@@ -1,449 +1,293 @@
 locale: ar-EG
 translations:
-  ###########################################################################
-  # Introduction
-  ###########################################################################
+
+  - key: general.results.description.css2021
+    t: نسخة عام 2021 من الاستطلاع السنوي حول أحدث الاتجاهات في النظام البيئي لـ CSS.
 
   - key: introduction.css2021
     t: |
 
-      <span class="first-letter">D</span>o woodworkers have to learn a new, better way to saw a board every couple years? Do painters feel like frauds for still using oil paint? Or is it just us front-end developers who get to experience this constant state of change?
+     هل يتعين على النجارين تعلم طريقة جديدة وأفضل لنشر الألواح كل بضع سنوات؟ هل يشعر الرسامون بالخجل من استخدامهم للطلاء الزيتي؟ أم أننا نحن مطوري واجهات المستخدم فقط من نشهد هذا التغيير المستمر؟
 
-      With container queries and more just around the corner, things are definitely moving fast. And since we need to keep up as well, we took the time to give these survey results a couple new power-ups of their own! 
+     مع اقتراب ظهور استعلامات الحاويات وغيرها، تتطور الأمور بسرعة فائقة. ولأننا بحاجة لمواكبة هذا التطور، فقد خصصنا بعض الوقت لإضافة مزايا جديدة إلى نتائج هذا الاستطلاع!
 
-      What this means in practice is that we can now cross-reference two datapoints, such as yearly salaries by experience level; or gender by country. You'll see some of these breakdowns included throughout the results, but we encourage you to explore the data further using [our API](https://api.stateofjs.com/) or by [downloading our data](https://www.kaggle.com/sachag/state-of-css). Let us know if you end up making your own data visualizations!
+     يعني هذا عمليًا أنه بإمكاننا الآن الربط بين نقطتي بيانات، مثل الرواتب السنوية حسب مستوى الخبرة، أو الجنس حسب البلد. ستجد بعض هذه التفاصيل مُدرجة في النتائج، ولكننا نشجعك على استكشاف البيانات بشكل أعمق باستخدام واجهة برمجة التطبيقات (API) الخاصة بنا (https://api.stateofjs.com/) أو عن طريق تنزيل بياناتنا (https://www.kaggle.com/sachag/state-of-css). أخبرنا إذا قمت بإنشاء رسوم بيانية خاصة بك!
 
-      And now, let's see what CSS has been up to this year!
+     والآن، دعونا نرى ما الذي أنجزته لغة CSS هذا العام!
 
-      *Note: We've had to push back the 2021 [State of JavaScript](http://stateofjs.com/) survey to January 2022 for lack of time. See you after the holidays!*
+     *ملاحظة: اضطررنا لتأجيل استطلاع [حالة جافا سكريبت](http://stateofjs.com/) لعام 2021 إلى يناير 2022 لضيق الوقت. نراكم بعد العطلات!*
 
       <span class="conclusion__byline">– Sacha Greif</span>
 
-  ###########################################################################
-  # Tshirt
-  ###########################################################################
 
-  - key: sections.tshirt.title
-    t: T-shirt
-
-  - key: sections.tshirt.description
+  - key: sections.user_info.description.css2021
     t: |
-      ## Support the Survey With the State of CSS T-Shirt
+      وصل استطلاع هذا العام إلى **8,714** مطورًا حول العالم.
 
-      Between the bad video quality, the bulky cassettes, and having to rewind, there's not much to miss about the VHS era. But one thing we *do* miss are the amazing 90s visuals that used to adorn blank VHS tapes. 
-
-      But now, thanks to the talented Christopher Kirk-Nielsen you can enjoy all this retro radness while also celebrating your love for CSS at the same time!
-
-  - key: tshirt.about
-    t: About the T-shirt
-
-  - key: tshirt.description
+  - key: sections.features.description.css2021
     t: |
-      We use a high-quality, super-soft tri-blend shirt with a slim fit printed by our partners at Cotton Bureau.
+      لا تظهر ديناميكية CSS أي علامة على التباطؤ؛ إذ يسعى المطورون إلى تبني الميزات الجديدة الحالية ويتطلعون إلى مزيد من الابتكار خلال السنوات القليلة المقبلة.
 
-  - key: tshirt.getit
-    t: Get It
-
-  - key: tshirt.price
-    t: USD $29 + shipping
-
-  - key: tshirt.designer.heading
-    t: About the Designer
-
-  - key: tshirt.designer.name
-    t: Christopher Kirk-Nielsen
-
-  - key: tshirt.designer.bio
+  - key: sections.technologies.description.css2021
     t: |
-      Originally from France but now based in the United States, Chris is not just an amazing front-end developer, but also a talented illustrator who specializes in retro visuals. In fact, we encourage you to also check out his [other t-shirt designs](https://chriskirknielsen.com/designs)!
+      يستخدم نحو 50% من المشاركين مكتبة واحدة أو أكثر من CSS-in-JS، ما يؤكد أن هذا المجال نجح في ترسيخ مكانته. لعل جانبي عالم الواجهات الأمامية ليسا متباعدين كما نظن؟
 
-  ###########################################################################
-  # Sections Introductions
-  ###########################################################################
-
-  - key: sections.user_info.description
+  - key: sections.tools_others.description.css2021
     t: |
-      This year's survey reached **8,714** developers throughout the world, and in order
-      to help highlight different voices and surface deeper insights, we made a special
-      effort to provide new ways to break our data down.
+      غالبًا ما ينطوي اختيار تقنية على سلسلة من المفاضلات الصعبة بين أولويات متنافسة، وقد حاولنا هذا العام تمثيل هذه العملية باستخدام صيغة أسئلة جديدة على شكل مواجهات إقصائية.
 
-  - key: sections.features.description
+  - key: sections.environments.description.css2021
     t: |
-      CSS's dynamism shows no sign of stopping, as developers make an effort to adopt the current
-      crop of new features while looking forward to even more innovation in the next few years.
+      لطالما جاءت إمكانية الوصول في مرتبة ثانوية عند تطوير الويب، لكن كثيرًا من المطورين يدركون الآن أنها ينبغي أن تكون الأساس الذي يقوم عليه كل شيء.
 
-  - key: sections.technologies.description
+  - key: sections.resources.description.css2021
     t: |
-      With nearly 50% of respondents happily using one or more CSS-in-JS library, it's safe to say that
-      the category has managed to carve out its niche. Maybe the two sides of the front-end world are 
-      not so far apart after all?
+      من الجيد تسليط الضوء على المدونات والبودكاست والمواقع، لكننا قررنا هذا العام التقدم خطوة أخرى وإبراز الأشخاص الذين يشكلون مجتمع CSS نفسه!
 
-  - key: sections.tools_others.description
+  - key: sections.opinions.description.css2021
     t: |
-      Picking a technology can often come down to a series of tough choices between 
-      competing priorities, and this year we tried to capture this process using a new bracket-style question format.
+      سواء كانت مشكلات تعيقك اليوم أو ميزات مفقودة تأمل استخدامها غدًا، فقد كانت هذه فرصتك للتنفيس ومشاركة ما يزعجك في CSS!
 
-  - key: sections.environments.description
-    t: |
-      Accessibility has long been an after-thought when it comes to web development, but many developers
-      are now realizing that it should in fact be the foundation on which everything else rests.
 
-  - key: sections.resources.description
-    t: |
-      Highlighting blogs, podcasts, and sites is fine, but this year we decided to go one step further
-      and actually feature the people who make up the CSS community themselves!
+  - key: options.features_categories.layout
+    aliasFor: sections.layout.title
+  - key: options.features_categories.shapes_graphics
+    aliasFor: sections.shapes_graphics.title
+  - key: options.features_categories.interactions
+    aliasFor: sections.interactions.title
+  - key: options.features_categories.typography
+    aliasFor: sections.typography.title
+  - key: options.features_categories.animations_transforms
+    aliasFor: sections.animations_transforms.title
+  - key: options.features_categories.accessibility
+    aliasFor: sections.accessibility.title
+  - key: options.features_categories.media_queries
+    aliasFor: sections.media_queries.title
+  - key: options.features_categories.other_features
+    aliasFor: sections.other_features.title
 
-  - key: sections.opinions.description
-    t: |
-      Whether it's pain points that hold you back today, or missing features that you hope to use
-      tomorrow, this was your chance to vent and share your gripes with CSS!
-
-  ###########################################################################
-  # Notes
-  ###########################################################################
-
-  - key: blocks.gender.note
-    t: |
-      If you're interested in learning more, we [wrote a blog post](https://dev.to/sachagreif/is-our-survey-biased-against-women-49oj) that addresses the survey's gender dynamics.
-
-  - key: blocks.css_missing_features.note
-    t: |
-      You can explore the full dataset of answers to this question in [this side project](https://whatsmissingfromcss.com/).
-
-  - key: blocks.source.note
-    t: >
-
-      This chart aggregates a mix of referrers, URL parameters, and freeform answers. 
-
-      - State of JS: the [State of JS](https://stateofjs.com) mailing list.
-
-      - State of CSS: the State of CSS mailing list; also matches `email`, `by email`, etc.
-
-      - Work: matches `work`, `colleagues`, `coworkers`, etc.
-
-  ###########################################################################
-  # Awards
-  ###########################################################################
 
   - key: award.feature_adoption_delta_award.comment
-    t: With a **{value}** progression in 2021, CSS comparison functions are becoming a key part of every CSS developer's toolkit.
+    t: بزيادة قدرها **{value}** في عام 2021، أصبحت دوال المقارنة في CSS جزءًا أساسيًا من أدوات كل مطور CSS.
 
-  # - key: award.tool_usage_delta_award.comment
-  #   t: No other tool comes even close to Tailwind CSS's dramatic **{value}** progression over the last year.
 
   - key: award.tool_satisfaction_award.comment
-    t: PostCSS takes the top spot once again with a **{value}** satisfaction ratio.
+    t: تتصدّر PostCSS مرة أخرى بنسبة احتفاظ تبلغ **{value}**.
 
   - key: award.tool_interest_award.comment
-    t: With a **{value}** ratio, CSS Modules again generated the most interest among CSS developers this year.
+    t: حققت CSS Modules مجددًا أعلى نسبة اهتمام بين مطوري CSS هذا العام، بمعدل **{value}**.
 
-  # - key: award.most_write_ins_award.comment
-  #   t: Many questions also accepted write-in answers, and with **{value}** mentions PhpStorm was the most popular item overall.
 
-  ###########################################################################
-  # Conclusion
-  ###########################################################################
 
   - key: conclusion.css2021
     t: |
-      <span class="first-line">The way you write CSS is about to change forever</span>
+      <span class="first-line">شارفت طريقة كتابة CSS على التغير إلى الأبد</span>
 
-      For many years now, many innovations in writing styles for the web have happened elsewhere: in preprocessors, JavaScript frameworks, or compilers. To be sure, CSS itself has also received some welcome improvements like [aspect-ratio](https://developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio) or [custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/--*). Yet we still reach for libraries and other helpers on a daily basis. 
+      لسنوات طويلة، ظهرت ابتكارات كثيرة في كتابة أنماط الويب خارج CSS: في المعالجات المسبقة وأطر JavaScript أو المترجمات. وبالطبع، حصلت CSS نفسها على تحسينات مرحب بها مثل [aspect-ratio](https://developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio) و[الخصائص المخصصة](https://developer.mozilla.org/en-US/docs/Web/CSS/--*). ومع ذلك، ما زلنا نعتمد يوميًا على المكتبات والأدوات المساعدة.
 
-      But there's a change coming. The core CSS language is getting shaken up and renewed, and we're right at the forefront of accelerated evolution. 
+      لكن تغييرًا قادمًا. إذ تشهد لغة CSS الأساسية تحولًا وتجددًا، ونحن في طليعة تطورها المتسارع.
 
-      [Container Queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Container_Queries) will bring in an entirely new era of responsive design, and [Cascade Layers](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer) will make our use of frameworks, theming and managing complex codebases significantly easier. 
+      ستدشن [استعلامات الحاويات](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Container_Queries) عصرًا جديدًا كليًا للتصميم المتجاوب، وستجعل [طبقات الشلال](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer) استخدام أطر العمل وتطبيق السمات وإدارة قواعد الشيفرة المعقدة أسهل بكثير.
 
-      When we look a little further ahead, we can also see the [@when/else conditional](https://css-tricks.com/proposal-for-css-when/) coming up, which will let us combine media, container and supports queries into a single at-rule.
+      وإذا تطلعنا قليلًا إلى المستقبل، نرى أيضًا اقتراب [الشرط @when/else](https://css-tricks.com/proposal-for-css-when/)، الذي سيتيح لنا جمع استعلامات الوسائط والحاويات والدعم في قاعدة at-rule واحدة.
 
-      And fingers crossed, 2022 is the year we finally see some movement on native CSS nesting. Those of us that work with tools like Sass and PostCSS already couldn't imagine another way of working.
+      ونأمل أن يكون 2022 العام الذي نشهد فيه أخيرًا تقدمًا في التداخل الأصلي في CSS. فمن يعمل منا بأدوات مثل Sass وPostCSS لم يعد يتخيل طريقة أخرى للعمل.
 
-      All of this together means that 2022 is likely to be a year where the way you write CSS is going to fundamentally change. It's an incredibly exciting period, and we look forward to all the amazing implementations in the year to come.
+      تعني هذه التطورات مجتمعة أن 2022 قد يكون عامًا تتغير فيه طريقة كتابة CSS تغيرًا جوهريًا. إنها فترة مثيرة للغاية، ونتطلع إلى جميع التطبيقات الرائعة في العام المقبل.
 
   - key: conclusion.css2021.bio
-    t: Web developer and creator of Polypane
+    t: مطور ويب ومنشئ Polypane
 
-  ###########################################################################
-  # Picks
-  ###########################################################################
 
-  - key: picks.my_pick
-    t: "My 2021 Pick: "
+  - key: picks.my_pick.css2021
+    t: "اختياري لعام 2021: "
   - key: picks.intro
-    t: We asked members of the CSS community to share their “pick of the year”
+    t: طلبنا من أعضاء مجتمع CSS مشاركة «اختيارهم لهذا العام»
 
-  - key: picks.georgedoescode.name
-    t: The CSS Paint API
-  - key: picks.georgedoescode.bio
-    t: Developer, writer, and generative artist.
-  - key: picks.georgedoescode.description
+  - key: picks.george_francis.name
+    t: واجهة CSS Paint البرمجية
+  - key: picks.george_francis.bio
+    t: مطور وكاتب وفنان توليدي.
+  - key: picks.george_francis.description
     t: |
-      The Paint API allows us to create images programmatically, 
-      to use in our CSS. It unlocks a whole world of creativity, 
-      and I am very excited about it!
+      تتيح لنا واجهة Paint البرمجية إنشاء الصور برمجيًا لاستخدامها في CSS. وهي تفتح عالمًا كاملًا من الإبداع، وأنا متحمس جدًا لها!
 
-  - key: picks.cassidoo.name
+  - key: picks.cassidy_williams.name
     t: Lynn Fisher
-  - key: picks.cassidoo.bio
-    t: Developer advocate, educator, and startup advisor.
-  - key: picks.cassidoo.description
+  - key: picks.cassidy_williams.bio
+    t: مدافع عن المطورين ومعلّم ومستشار للشركات الناشئة.
+  - key: picks.cassidy_williams.description
     t: |
-      I'd love to pick Lynn Fisher. She's consistently surprised 
-      and delighted the CSS community with her creative projects and experiments, 
-      and I love how much folks can learn from her!
+      أود اختيار Lynn Fisher. فهي تفاجئ مجتمع CSS وتسعده باستمرار بمشروعاتها وتجاربها الإبداعية، وأحب مقدار ما يمكن للناس تعلمه منها!
 
-  - key: picks.joshwcomeau.name
+  - key: picks.josh_comeau.name
     t: Amelia Wattenberger
-  - key: picks.joshwcomeau.bio
-    t: Software developer and creator of [CSS for JavaScript Developers](https://css-for-js.dev/).
-  - key: picks.joshwcomeau.description
+  - key: picks.josh_comeau.bio
+    t: مطورة برمجيات ومنشئة [CSS for JavaScript Developers](https://css-for-js.dev/).
+  - key: picks.josh_comeau.description
     t: |
-      Amelia is creating some of the most amazing 
-      interactive blog posts about CSS and JS. 
-      Check out this post about how percentages work in CSS!
+      تنشئ Amelia بعضًا من أروع التدوينات التفاعلية عن CSS وJS. اطلع على هذه التدوينة التي تشرح كيفية عمل النسب المئوية في CSS!
 
-  - key: picks.kevinjpowell.name
+  - key: picks.kevin_j_powell.name
     t: Stephanie Eckles
-  - key: picks.kevinjpowell.bio
-    t: CSS Evangelist
-  - key: picks.kevinjpowell.description
+  - key: picks.kevin_j_powell.bio
+    t: مبشّر بـ CSS
+  - key: picks.kevin_j_powell.description
     t: |
-      I'm constantly blown away by Stephanie's continued initiatives 
-      to help share her knowledge of modern CSS techniques, 
-      as well as her contagious enthusiasm for CSS.
+      تدهشني باستمرار مبادرات Stephanie المتواصلة لمشاركة معرفتها بتقنيات CSS الحديثة، إلى جانب حماسها المعدي تجاه CSS.
 
-  - key: picks.mmatuzo.name
+  - key: picks.manuel_matuzovic.name
     t: aspect-ratio
-  - key: picks.mmatuzo.bio
-    t: Front-end developer from Vienna, and creator of [htmhell.dev](https://htmhell.dev).
-  - key: picks.mmatuzo.description
+  - key: picks.manuel_matuzovic.bio
+    t: مطور واجهات أمامية من فيينا ومنشئ [htmhell.dev](https://htmhell.dev).
+  - key: picks.manuel_matuzovic.description
     t: |
-      All major browsers shipped support for aspect-ratio in 2021. 
-      At first I underestimated it, but there are so many 
-      situations where this property comes in handy.
+      أضافت جميع المتصفحات الرئيسية دعم aspect-ratio في 2021. قللت من أهميتها في البداية، لكن هناك مواقف كثيرة تكون فيها هذه الخاصية مفيدة.
 
-  - key: picks.lauragift_.name
+  - key: picks.gift_egwuenu.name
     t: Kevin Powell
-  - key: picks.lauragift_.bio
-    t: Frontend Developer and Content Creator
-  - key: picks.lauragift_.description
+  - key: picks.gift_egwuenu.bio
+    t: مطور واجهات أمامية وصانع محتوى
+  - key: picks.gift_egwuenu.description
     t: |
-      Kevin creates CSS content on YouTube and I really enjoy watching his videos a lot. 
-      He does a really good job teaching CSS concepts in a way that's easy and fun 
-      to understand.
+      ينشئ Kevin محتوى عن CSS على YouTube، وأستمتع كثيرًا بمشاهدة مقاطعه.
+      إنه بارع في شرح مفاهيم CSS بطريقة سهلة وممتعة.
 
-  - key: picks.ericwbailey.name
+  - key: picks.eric_w_bailey.name
     t: Miriam Suzanne
-  - key: picks.ericwbailey.bio
-    t: Inclusive Design and \#a11y advocate.
-  - key: picks.ericwbailey.description
+  - key: picks.eric_w_bailey.bio
+    t: مدافعة عن التصميم الشامل وإمكانية الوصول \#a11y.
+  - key: picks.eric_w_bailey.description
     t: |
-      CSS is about to go from good to great. 
-      Miriam's work on Container Queries and Cascade Layers is going 
-      to revolutionize how CSS is written.
+      توشك CSS على الانتقال من الجيد إلى الممتاز. سيحدث عمل Miriam على استعلامات الحاويات وطبقات الشلال ثورة في طريقة كتابة CSS.
 
-  - key: picks.samuelkraft.name
+  - key: picks.samuel_kraft.name
     t: Vanilla Extract
-  - key: picks.samuelkraft.bio
-    t: Frontend & design
-  - key: picks.samuelkraft.description
+  - key: picks.samuel_kraft.bio
+    t: الواجهات الأمامية والتصميم
+  - key: picks.samuel_kraft.description
     t: |
-      Lately I've loved working with Vanilla Extract, it's like CSS Modules but 
-      fully typed with a magical developer experience.
+      استمتعت مؤخرًا بالعمل باستخدام Vanilla Extract؛ فهي تشبه CSS Modules لكنها ذات أنواع كاملة وتوفر تجربة تطوير ساحرة.
 
-  - key: picks.sachagreif.name
+  - key: picks.sacha_greif.name
     t: Open Props
-  - key: picks.sachagreif.bio
-    t: State of JS and State of CSS creator
-  - key: picks.sachagreif.description
+  - key: picks.sacha_greif.bio
+    t: منشئ State of JS وState of CSS
+  - key: picks.sacha_greif.description
     t: |
-      It's really cool to see the feedback loop between new CSS features and new 
-      projects taking advantage of them! And I think Adam Argyle's Open Props 
-      is a great use of Custom Properties (CSS variables).
+      من الرائع رؤية حلقة التغذية الراجعة بين ميزات CSS الجديدة والمشروعات الجديدة التي تستفيد منها! وأرى أن Open Props من Adam Argyle مثال رائع على استخدام الخصائص المخصصة (متغيرات CSS).
 
-  - key: picks.shadeed9.name
-    t: Container Queries
-  - key: picks.shadeed9.bio
-    t: Author of [Debugging CSS](https://debuggingcss.com/), Writing at [ishadeed.com](http://ishadeed.com)
-  - key: picks.shadeed9.description
+  - key: picks.ahmad_shadeed.name
+    t: استعلامات الحاويات
+  - key: picks.ahmad_shadeed.bio
+    t: مؤلف [Debugging CSS](https://debuggingcss.com/) ويكتب في [ishadeed.com](http://ishadeed.com)
+  - key: picks.ahmad_shadeed.description
     t: |
-      CSS container queries again! We got the chance to play with them in a browser. 
-      Thanks to Miriam Suzanne for moving this forward! 
-      I can't wait to use them without a flag.
+      استعلامات حاويات CSS مرة أخرى! أتيحت لنا فرصة تجربتها في المتصفح. شكرًا لـ Miriam Suzanne على دفعها إلى الأمام! لا أطيق انتظار استخدامها دون تفعيل علامة تجريبية.
 
-  # - key: picks.georgedoescode.name
-  #   t:
-  # - key: picks.georgedoescode.bio
-  #   t:
-  # - key: picks.georgedoescode.description
-  #   t: |
 
-  - key: picks.argyleink.name
-    t: CSS Noise
-  - key: picks.argyleink.bio
-    t: CSS at Google
-  - key: picks.argyleink.description
+  - key: picks.adam_argyle.name
+    t: ضوضاء CSS
+  - key: picks.adam_argyle.bio
+    t: CSS في Google
+  - key: picks.adam_argyle.description
     t: |
-      CSS generated texture and randomness makes for unique and 
-      interesting paint jobs in your design. 
-      Noise tools have made the technique accessible.
+      ينتج عن توليد الأنسجة والعشوائية في CSS تصاميم فريدة ومثيرة للاهتمام. وقد جعلت أدوات الضوضاء هذه التقنية في متناول الجميع.
 
-  - key: picks.walterstephanie.name
+  - key: picks.stephanie_walter.name
     t: Miriam Suzanne
-  - key: picks.walterstephanie.bio
-    t: UX Researcher and CSS lover
-  - key: picks.walterstephanie.description
+  - key: picks.stephanie_walter.bio
+    t: باحثة تجربة مستخدم ومحبّة لـ CSS
+  - key: picks.stephanie_walter.description
     t: |
-      Miriam is an artist and an activist who creates software and art that celebrate the queer complexity of human experience. She's a CSS expert, and is doing an amazing job on the specifications for CSS Container Queries.
+      Miriam فنانة وناشطة تنشئ برمجيات وأعمالًا فنية تحتفي بتعقيد التجربة الإنسانية الكويرية. وهي خبيرة في CSS وتؤدي عملًا رائعًا على مواصفات استعلامات حاويات CSS.
 
-  - key: picks.michebarks.name
-    t: “Building a Color Scheme” by Adam Argyle
-  - key: picks.michebarks.bio
-    t: Senior Front End Developer
-  - key: picks.michebarks.description
+  - key: picks.michelle_barker.name
+    t: «إنشاء نظام ألوان» بقلم Adam Argyle
+  - key: picks.michelle_barker.bio
+    t: مطور واجهات أمامية أول
+  - key: picks.michelle_barker.description
     t: |
-      I love this article because although custom properties have been around for a while now, it really takes them to a different level and showcases their power. I hope it makes some people think of them in a different way, as more than simple variables.
+      أحب هذه المقالة لأنها ترتقي بالخصائص المخصصة إلى مستوى مختلف وتبرز قوتها، رغم وجودها منذ فترة. آمل أن تدفع بعض الناس إلى رؤيتها بطريقة مختلفة، باعتبارها أكثر من مجرد متغيرات بسيطة.
 
-  # - key: picks.christianoliff.bio
-  #   t: Front-end developer for Trimble MAPS
-  # - key: picks.christianoliff.description
-  #   t: |
-  #       One thing I've really started using and appreciating this year though is Purge CSS- an awesome tool for removing unused CSS. It can greatly reduce the size of your CSS, and its fast and easy to use.
 
-  - key: picks.kilianvalkhof.name
+  - key: picks.kilian_valkhof.name
     t: prefers-reduced-data
-  - key: picks.kilianvalkhof.bio
-    t: Web developer and creator of Polypane
-  - key: picks.kilianvalkhof.description
+  - key: picks.kilian_valkhof.bio
+    t: مطور ويب ومنشئ Polypane
+  - key: picks.kilian_valkhof.description
     t: |
-      We need more devs to ask browsers about this feature, and to realize how big a difference it can make. With 64% of respondents not knowing it though, we have work to do!
+      نحتاج إلى مزيد من المطورين ليسألوا المتصفحات عن هذه الميزة ويدركوا حجم الفرق الذي يمكن أن تحدثه. لكن بما أن 64% من المشاركين لا يعرفونها، فما زال أمامنا عمل كثير!
 
-  # - key: picks.piccalilli_.bio
-  #   t: Freelance designer & dev who runs piccalil.li
-  # - key: picks.piccalilli_.description
-  #   t: |
-  #       This blog is an absolute gold mine of CSS knowledge. Michelle is a CSS legend and every post or tutorial they write is heaped with useful content.
-
-  # - key: picks.piccalilli_.bio
-  #   t: Freelance designer & dev who runs piccalil.li
-  # - key: picks.piccalilli_.description
-  #   t: |
-  #       This blog is an absolute gold mine of CSS knowledge. Michelle is a CSS legend and every post or tutorial they write is heaped with useful content.
-
-  # - key: picks.sarasoueidan.bio
-  #   t: Independent UI/design engineer
-  # - key: picks.sarasoueidan.description
-  #   t: |
-  #       My pick is a person, namely Rachel Andrew. She taught CSS Grid to a whole generation of developers.
-
-  # - key: picks.5t3ph.bio
-  #   t: Software Engineer @ Microsoft
-  # - key: picks.5t3ph.description
-  #   t: |
-  #       In this conference talk, Manuel Matuzovic provides thoughtfully
-  #       crafted examples that are engaging, approachable, and actionable.
-
-  # - key: picks.hugogiraudel.bio
-  #   t: Non-binary accessibility & diversity advocate
-  # - key: picks.hugogiraudel.description
-  #   t: |
-  #       Fela is an amazing piece of software.
-  #       It’s pretty powerful, relatively easy to use and very performant
-
-  # - key: picks.foolip.bio
-  #   t: Software Engineer @ Google
-  # - key: picks.foolip.description
-  #   t: |
-  #       Sergio has recently fixed lots of Flexbox in WebKit and even some in Chromium,
-  #       notably bringing flex gap to WebKit,
-  #       which means that soon it will be available on all modern browsers.
-
-  # - key: picks.jina.bio
-  #   t: Design systems advocate and practitioner
-  # - key: picks.jina.description
-  #   t: |
-  #       The media query to reduce motion, which helps avoid
-  #       triggering dizziness and discomfort.
-
-  ###########################################################################
-  # Sponsors
-  ###########################################################################
-
-  - key: sponsors.frontendmasters.description
-    t: Advance your skills with in-depth, modern front-end engineering courses.
-  - key: sponsors.polypane.description
-    t: The browser for ambitious devs. Build responsive, accessible and fast websites with ease.
-  - key: sponsors.google_chrome.description
-    t: Thanks to the Google Chrome team for supporting our work.
-
-  ###########################################################################
-  # FAQ/About
-  ###########################################################################
-
-  - key: about.content
+  - key: about.content.css2021
     t: >
-      The 2021 State of CSS survey ran from October 5 to November 2 2021, and collected 8714 responses. The survey is run by me, [Sacha Greif](https://sachagreif.com/), with help from a team of open-source contributors and consultants. 
+      أُجري استطلاع حالة CSS لعام 2021 من 5 أكتوبر إلى 2 نوفمبر 2021، وجمع 8,714 إجابة. أدير الاستطلاع أنا [Sacha Greif](https://sachagreif.com/) بمساعدة فريق من المساهمين والاستشاريين في البرمجيات مفتوحة المصدر.
+
+      صمم [Christopher Kirk-Nielsen](http://chriskirknielsen.com/) شعار هذا العام وقميصه، وأعد رسومهما المتحركة.
+
+      ### أهداف الاستطلاع
+
+      أُنشئ هذا الاستطلاع، إلى جانب استطلاع [حالة JavaScript](https://stateofjs.com/)، لتحديد التوجهات القادمة في منظومة تطوير الويب ومساعدة المطورين على اتخاذ قراراتهم التقنية.
+
+      لذلك تركز هذه الاستطلاعات على توقع ما سيظهر خلال السنوات القليلة المقبلة بدلًا من تحليل ما هو شائع الآن، ولهذا لا تشمل دائمًا الميزات أو التقنيات الأكثر انتشارًا حاليًا.
+
+      ### تصميم الاستطلاع
+
+      استند تصميم الاستطلاع جزئيًا إلى استطلاع العام الماضي، وشمل فترة مفتوحة للملاحظات نوقش خلالها مخطط الاستطلاع [على GitHub](https://github.com/StateOfJS/StateOfCSS-2020/issues/8).
+
+      كانت جميع أسئلة الاستطلاع اختيارية.
+
+      ### المشاركون في الاستطلاع
+
+      كان الاستطلاع متاحًا للجميع عبر الإنترنت، ولم يُستبعد المشاركون أو يُختاروا بأي طريقة. وجاء المشاركون أساسًا من مزيج ضم مشاركين في استطلاعات سابقة (أُبلغوا عبر قائمة بريدية مخصصة) وزوارًا من وسائل التواصل الاجتماعي.
+
+      ### التمثيل والشمول
+
+      نؤمن بأهمية إتاحة الفرصة لكل مجتمع للتعبير عن رأيه، لكن الاستطلاع المفتوح كهذا سيواجه دائمًا صعوبة في تمثيل الجميع على نحو مناسب، خصوصًا عند إجرائه عبر أنظمة تحمل تحيزاتها الخاصة.
 
 
-      This year's logo and t-shirt were designed and animated by [Christopher Kirk-Nielsen](http://chriskirknielsen.com/).
-
-      ### Survey Goals
-
-      This survey, along with the [State of JavaScript](https://stateofjs.com/) survey, was created to identify upcoming trends in the web development ecosystem in order to help developers make technological choices. 
+      ولموازنة ذلك، نطبق ثلاث استراتيجيات مختلفة:
 
 
-      As such, these surveys are focused on anticipating what's coming over the next few years rather than analyzing what's popular now, which is why the features or technologies that are currently most widespread are not always included. 
+      - **التواصل المجتمعي**: تواصلنا هذا العام مع 23 منظمة تمثل المطورين من ذوي البشرة الملونة ومجتمع الميم، على أمل إقامة شراكات. ورغم أن عددًا قليلًا جدًا منها رد، سنواصل البحث عن طرق للوصول إلى جمهور يتجاوز نطاقنا الحالي.
 
-      ### Survey Design
+      - **تحليل البيانات**: نسعى دائمًا، من خلال ميزات مثل الأوجه والمتغيرات، إلى تسهيل إبراز آراء أي شريحة سكانية مهما كان تمثيلها محدودًا في بياناتنا.
 
-      The survey was designed in part based on last year's survey, with an open feedback period where the survey outline was discussed [on GitHub](https://github.com/StateOfJS/StateOfCSS-2020/issues/8). 
+      - **خفض العوائق**: قد يؤدي طول الاستطلاع أو صعوبة الوصول إليه أو بطء تحميله أو اقتصاره على الإنجليزية وغيرها إلى فرض «كلفة جهد» تستبعد شرائح من المجتمع لا تستطيع تحملها. ويمكن لمعالجة هذه المشكلات خفض عوائق المشاركة وجعل جمهورنا أكثر تنوعًا.
 
-      All survey questions were optional. 
+      ### تمويل المشروع
 
-      ### Survey Audience
-
-      The survey was openly accessible online and respondents were not filtered or selected in any way. Respondents were primarily a mix of respondents from past surveys (alerted through a dedicated mailing list) and social media traffic. 
-
-      ### Representativeness & Inclusivity
-
-      While we believe it's important to give a voice to every community, the reality is that an open survey like this one will always struggle to properly represent everybody, especially when operating through systems that already carry their own inherent biases. 
+      يأتي تمويل هذا المشروع من مصادر متعددة:
 
 
-      In order to counter-balance this, we are implementing three distinct strategies:
+      - **مبيعات القمصان**.
+
+      - **الروابط المدعومة**: يوفر شريكنا [Frontend Masters](https://frontendmasters.com/) روابط الموارد الموصى بها في أسفل كل صفحة.
+
+      - **تمويل آخر**: خصص فريق [Google Chrome](https://www.google.com/chrome/) هذا العام ميزانية صغيرة للمساعدة في توظيف [استشاري لإمكانية الوصول](https://fossheim.io/) للعمل على الاستطلاع.
 
 
-      - **Outreach**: this year, we reached out to 23 organizations representing BIPOC and LGBTQ developers in the hopes of partnering up. While very few of them replied, we will keep looking for ways to reach out beyond our current audience.
+      رغم مصادر التمويل هذه، لا تزال الاستطلاعات في معظمها مشروعًا ممولًا ذاتيًا، ونقدر بشدة أي مساهمة أو رعاية. وأود خصوصًا التعاون عن قرب مع مزيد من مطوري المتصفحات، لما لهم من دور محوري في منظومة الويب.
 
-      - **Data Analysis**: through features like facets and variants, we're always trying to make it easier to surface the voices of any demographic segment, no matter how minoritized it might be in our data. 
+      ### لمحة تقنية
 
-      - **Barrier Lowering**: making the survey too long, inaccessible, slow to load, English-only, etc. can all contribute to imposing an "effort tax" that cuts off the parts of the community that can't afford to pay it. Fixing these issues can lower the barrier to entry and in the process make our audience more diverse. 
+      يمكنك الاطلاع [هنا](https://dev.to/sachagreif/how-the-state-of-js-css-surveys-are-run-4lnb) على لمحة تقنية أكثر تفصيلًا عن إدارة الاستطلاعات.
 
-      ### Project Funding
+      - **جمع البيانات**: تطبيق مخصص باستخدام [Vulcan.js](http://vulcanjs.org/).
 
-      Funding from this project comes from a variety of sources:
+      - **تخزين البيانات ومعالجتها**: MongoDB وتجميعات MongoDB.
 
+      - **واجهة API للبيانات**: واجهة GraphQL API باستخدام Node.js.
 
-      - **T-shirt sales**. 
+      - **موقع النتائج**: تطبيق React باستخدام [Gatsby](https://www.gatsbyjs.com/).
 
-      - **Sponsored links**: the links to recommended resources at the bottom of each page are provided by our partner [Frontend Masters](https://frontendmasters.com/).
+      - **تصوير البيانات**: مكتبة تصوير البيانات [Nivo](https://nivo.rocks/) لـ React.
 
-      - **Other Funding**: this year, the [Google Chrome](https://www.google.com/chrome/) team set aside a small budget to help hire an [accessibility consultant](https://fossheim.io/) to work on the survey.
+      - **الخطوط**: [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono) و[Bebas Neue](https://fonts.google.com/specimen/Bebas+Neue).
 
+  - key: general.css2021.survey_intro
+    t: |
+      مرحبًا CSS، ما جديدك مؤخرًا؟ حقًا، `@container`؟ وأحجام العناصر الذاتية؟ و`@property` أيضًا؟! يا لك من منشغلة!
 
-      Despite these funding sources, the surveys remains mostly a self-funded project overall and any contribution or sponsorship would be greatly appreciated. I would especially like to work closely with more browser vendors, since they play such a central role in the web ecosystem.  
-
-      ### Technical Overview
-
-      You can find a more in-depth technical overview of how the surveys are run [here](https://dev.to/sachagreif/how-the-state-of-js-css-surveys-are-run-4lnb).
-
-      - **Data collection**: custom [Vulcan.js](http://vulcanjs.org/) app.
-
-      - **Data storage/processing**: MongoDB & MongoDB Aggregations.
-
-      - **Data API**: Node.js GraphQL API. 
-
-      - **Results Site**: [Gatsby](https://www.gatsbyjs.com/) React app.
-
-      - **Data Visualizations**: [Nivo](https://nivo.rocks/) React dataviz library. 
-
-      - **Type**: [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono) and [Bebas Neue](https://fonts.google.com/specimen/Bebas+Neue).
+      رغم استمرار الجائحة في جعل حياة الجميع أصعب طوال 2021، تمكن مساهمون متفانون من أنحاء العالم بطريقة ما من مواصلة دفع CSS إلى الأمام.
+      وحان الوقت مجددًا لاستطلاع منظومة CSS ومعرفة إلى أين تتجه الأمور، وربما تعلم بعض الأشياء الجديدة في الطريق!

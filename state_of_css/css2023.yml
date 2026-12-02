@@ -1,9 +1,354 @@
 locale: ar-EG
 translations:
-  ###########################################################################
-  # Introduction
-  ###########################################################################
+
+  - key: general.results.description.css2023
+    t: إصدار 2023 من الاستطلاع السنوي حول أحدث التوجهات في منظومة CSS.
+
+  - key: general.css2023.results_intro
+    t: |
+
+      لن أخفي عليكم أن مواكبة CSS لم تكن سهلة مؤخرًا. لحسن الحظ، تولت [Chen Hui Jing](https://chenhuijing.com/) هذا العام قيادة عملية تصميم الاستطلاع، مستفيدة من العمل الذي أنجزته [Lea Verou](https://lea.verou.me/) العام الماضي.
+
+      كما حالفنا الحظ بالحصول على دعم فريق Google Chrome، الذي يستعين بهذه النتائج، إلى جانب مطوري المتصفحات الآخرين، لتوجيه خططه المستقبلية.
+
+      وبفضل كل هذا الدعم الإضافي، تمكنا من تقديم مجموعة من الميزات الجديدة، بدءًا بإمكانية **تخصيص المخططات**. انقر على أيقونة <span class="customize-chart-icon">«الإعدادات»</span> بجوار أي مخطط لتصفيته حسب الراتب أو البلد أو أي متغير آخر تريده!
+
+      والآن، لنرَ كيف تطورت CSS في 2023!
+
 
   - key: introduction.css2023
     t: |
-      CSS continues to evolve at a rapid pace.
+      <span class="first-letter">ت</span>مر CSS بفترة من التقدم غير المسبوق. فمع `:has()` واستعلامات الحاويات وSubgrid وغيرها الكثير، تصل ميزات جديدة إلى المتصفحات كل شهر تقريبًا.
+
+      لكن هذا النمو قد يجعل الأمور مربكة بعض الشيء. لحسن الحظ، ساعدتنا [Chen Hui Jing](https://chenhuijing.com/) هذا العام في تصميم الاستطلاع وإرشادنا عبر غابة CSS.
+
+      وبما أننا نتحدث عن الاستطلاع، هل تعلم أن مطوري المتصفحات يستخدمون بياناته ضمن مبادرة [Interop](https://web.dev/interop-2023/) لتحديد الميزات التي سيعملون عليها لاحقًا؟
+
+      وأخيرًا، نقدم هذا العام ميزة جديدة: إمكانية **تخصيص المخططات** باستخدام عوامل تصفية البيانات التي تختارها. نتطلع إلى معرفة الأفكار الجديدة التي ستتوصل إليها!
+
+      <span class="conclusion__byline">– ساشا غريف</span>
+
+
+  - key: sections.user_info.description.css2023
+    t: |
+      وصل استطلاع هذا العام إلى **9,190** مطورًا حول العالم.
+
+  - key: sections.features.description.css2023
+    t: |
+      تشهد CSS زخمًا مؤخرًا، ويبدأ مجتمع المطورين تدريجيًا في اعتماد العديد من الميزات الجديدة التي أُضيفت إليها.
+
+  - key: sections.css_frameworks.description.css2023
+    t: |
+      تبرز Tailwind CSS مرة أخرى بوصفها إطار واجهات المستخدم الرئيسي الذي يسعد المطورون بمواصلة استخدامه، بينما تحظى Open Props بقاعدة صغيرة من المستخدمين المتحمسين.
+
+  - key: sections.css_in_js.description.css2023
+    t: |
+      بعد نمو أولي، يبدو أن مجال CSS-in-JS قد وصل إلى مرحلة استقرار، وربما كان تبني CSS الأصلية لكثير من مزاياه الرئيسية عاملًا مهمًا في ذلك.
+
+  - key: sections.other_tools.description.css2023
+    t: |
+      بعد 30 عامًا على ابتكار المتصفح، لا نزال نشهد ابتكارات في هذا المجال مع ظهور متصفحات جديدة مثل Brave وArc، واكتساب أدوات متخصصة مثل Polypane حصة في السوق.
+
+  - key: sections.usage.description.css2023
+    t: |
+      مهما كانت طريقة استخدامك لـ CSS، تظهر البيانات أن ضمان عمل شيفرتك في جميع المتصفحات لا يزال مصدر قلق، خصوصًا للميزات الأحدث مثل `:has()`.
+
+  - key: sections.resources.description.css2023
+    t: |
+      يزداد مجتمع CSS حيوية أكثر من أي وقت مضى، بفضل المدونات وقنوات YouTube والبودكاست.
+
+
+  - key: options.features_categories.layout
+    aliasFor: sections.layout.title
+  - key: options.features_categories.shapes_graphics
+    aliasFor: sections.shapes_graphics.title
+  - key: options.features_categories.interactions
+    aliasFor: sections.interactions.title
+  - key: options.features_categories.typography
+    aliasFor: sections.typography.title
+  - key: options.features_categories.accessibility
+    aliasFor: sections.accessibility.title
+  - key: options.features_categories.other_features
+    aliasFor: sections.other_features.title
+  - key: options.features_categories.colors
+    aliasFor: sections.colors.title
+  - key: options.features_categories.selectors
+    aliasFor: sections.selectors.title
+
+  - key: user_info.country_low_vs_high_income.description.css2023
+    t: >
+      يؤدي تقسيم المشاركين إلى فئتي الدخل المنخفض والمرتفع إلى قائمتين مختلفتين جدًا من البلدان.
+
+  - key: user_info.higher_education_degree_by_gender.description.css2023
+    t: >
+      كانت نسبة النساء أعلى من المتوقع بين المشاركين الحاصلين على شهادة جامعية في مجالات لا تتعلق بـ CSS، وربما يشير ذلك إلى كثرة التغييرات المهنية.
+
+  - key: user_info.source_by_gender.description.css2023
+    t: >
+      رغم أن إجمالي الأعداد المنخفض يجعل استخلاص النتائج صعبًا، كانت نسبة النساء الأعلى بين المشاركين الذين عرفوا بالاستطلاع من مكان عملهم أو عبر التوصيات الشفهية، خصوصًا مقارنة بشبكات التواصل مثل Twitter أو YouTube.
+
+  - key: user_info.source_by_race_ethnicity.description.css2023
+    t: >
+      مع مراعاة صغر حجم العينة، يبرز YouTube بوصفه أحد أكثر مصادر الوصول إلى الاستطلاع تنوعًا من حيث العرق والإثنية.
+
+  - key: user_info.average_income_by_company_size.description.css2023
+    t: >
+      يعمل المشاركون الأعلى دخلًا في شركات كبيرة، لكن من اللافت أن العاملين لحسابهم الخاص يتفوقون قليلًا في الدخل على العاملين في الشركات الصغيرة.
+
+  - key: user_info.yearly_salary_usa_vs_the_world.description.css2023
+    t: >
+      عند مقارنة دخل الولايات المتحدة ببقية العالم، يتضح أن المطورين الأمريكيين ممثلون بنسبة أكبر من المتوقع في فئات الدخل الأعلى.
+
+
+  - key: award.feature_adoption_delta_award.comment
+    t: |
+      تعد الخاصية `gap` إضافة مفيدة جدًا إلى Flexbox، لذا ليس مستغربًا أن تحقق **{value}** من التقدم في 2023.
+
+
+  - key: award.most_commented_feature_award.comment
+    t: مع **{value}** تعليقًا، لم تقترب أي ميزة أخرى من مقدار التفاعل الذي حققته Subgrid.
+
+  - key: award.tool_satisfaction_award.comment
+    t: |
+      من بين جميع حلول CSS-in-JS، كانت Open Props الوحيدة التي حافظت على معدل احتفاظ مرتفع للغاية بلغ **{value}**.
+
+
+  - key: award.most_write_ins_award.comment
+    t: |
+      مع **{value}** ذكرًا، كانت Panda الأداة الأكثر ورودًا بفارق كبير في الأسئلة المفتوحة.
+
+
+  - key: conclusion.css2023.chen_hui_jing
+    t: |
+      <span class="first-line">بينما يتزايد استخدام ميزات CSS الأحدث، يتراجع استخدام أطر عمل CSS.</span>
+
+      قد يشير ذلك إلى أن المطورين بدأوا يعتادون فكرة عدم الحاجة إلى انتظار طويل لاستخدام ميزات CSS الأحدث، لأن المتصفحات تواكبها أسرع بكثير من السابق.
+
+      ومع ارتفاع الوعي بميزات CSS الأصلية مثل التداخل و`:has()` (التي يمكن أن تعمل كمحدد للعنصر الأب، لكنها أكثر من ذلك بكثير!)، يبدو أننا على أعتاب انتشار واسع لهذه الميزات.
+
+      ومن بين كل هذه الميزات، لدي مفضلة شخصية لهذا العام: `text-wrap: balance`. فهي تقدم حلًا بسطر واحد لطلب تلقيته باستمرار طوال مسيرتي في تطوير الويب: «هل يمكننا ضبط العنوان بحيث لا تبقى الكلمة الأخيرة وحيدة؟»
+
+      ومن المثير للاهتمام أن كثيرًا من المطورين يرون أن التحريك إلى `auto` والتخطيط الحجري من الميزات الناقصة في CSS. صحيح أن تحديد المتصفحات لأبعاد العناصر، وخاصة الارتفاع، كان صعبًا دائمًا عندما لا تُصرح هذه الأبعاد بوضوح.
+
+      لكن كما ذكرت [Lea Verou](https://lea.verou.me/) العام الماضي، فإن مبادرات مثل [Interop](https://wpt.fyi/interop-2023)، التي تجمع المتصفحات، قد تحول الميزات التي اعتُقد سابقًا أنها مستحيلة إلى واقع!
+
+  - key: conclusion.css2023.chen_hui_jing.bio
+    t: مهندس تجربة المطورين في مؤسسة Interledger
+
+
+  - key: picks.my_pick.css2023
+    t: "اختياري لعام 2023: "
+  - key: picks.intro
+    t: طلبنا من أعضاء مجتمع CSS مشاركة «اختيارهم لهذا العام»
+
+
+
+  - key: picks.kevin_j_powell.name
+    t: Ahmad Shadeed
+  - key: picks.kevin_j_powell.bio
+    t: مبشّر بـ CSS
+  - key: picks.kevin_j_powell.description
+    t: |
+      مدونة أحمد مصدر للمعرفة والإلهام، إذ تتناول الموضوعات بتعمق وتضم رسومًا توضيحية وأمثلة استخدام رائعة.
+
+
+  - key: picks.josh_comeau.name
+    t: بودكاست CSS
+  - key: picks.josh_comeau.bio
+    t: مدرّس دورة CSS for JavaScript Developers
+  - key: picks.josh_comeau.description
+    t: |
+      يقدم هذا البودكاست جولة ممتعة بين مجموعة من ميزات CSS المهمة والحديثة.
+      ويقدمه أونا كرافيتس وآدم أرجايل، وهما شخصان رائعان بحق.
+
+  - key: picks.adam_argyle.name
+    t: Zag.js
+  - key: picks.adam_argyle.bio
+    t: علاقات المطورين في Google Chrome
+  - key: picks.adam_argyle.description
+    t: |
+      يعمل الموهوبون في ChakraUI على بناء مكونات وأفكار من الجيل التالي، ولا أطيق انتظار رؤية ما سيقدمونه أيضًا.
+
+
+
+  - key: picks.jhey_tompkins.name
+    t: |
+      المحدد `:has()`
+  - key: picks.jhey_tompkins.bio
+    t: الرئيس التنفيذي لـ Fancy CSS
+  - key: picks.jhey_tompkins.description
+    t: |
+      `:has()` ميزة سحرية تتيح لك الجمع بين واجهات برمجية أخرى مثل استعلامات الحاويات والتموضع بالارتكاز وغيرها. يحمسني أن أرى الطرق الجديدة والمبتكرة التي سيجدها المجتمع لاستخدامها.
+
+
+  - key: picks.ahmad_shadeed.name
+    t: الحركات المدفوعة بالتمرير
+  - key: picks.ahmad_shadeed.bio
+    t: مهندس تصميم وكاتب في [ishadeed.com](https://ishadeed.com/)
+  - key: picks.ahmad_shadeed.description
+    t: |
+      لو عدت بالزمن عامين، لما تخيلت أبدًا أن CSS ستضم حركات مدفوعة بالتمرير. لكن ها نحن هنا!
+
+
+
+  - key: picks.sara_soueidan.name
+    t: |
+      `color-contrast()`
+  - key: picks.sara_soueidan.bio
+    t: مهندس تصميم شامل ومعلّم
+  - key: picks.sara_soueidan.description
+    t: |
+      أختار `color-contrast()` لأنها تستحق مزيدًا من الاهتمام. إنها من الميزات القليلة التي تجعل تصميم تجارب المستخدمين _أسهل_ علينا نحن المطورين. لا يمكن أن يأتي دعمها عبر المتصفحات بالسرعة الكافية.
+
+  - key: picks.adam_wathan.name
+    t: Lightning CSS
+  - key: picks.adam_wathan.bio
+    t: منشئ Tailwind CSS
+  - key: picks.adam_wathan.description
+    t: |
+      أداة معالجة CSS فائقة السرعة وشاملة، تتولى إضافة بادئات المتصفحات والتصغير وتحويل الميزات الحديثة، كما توفر منصة رائعة للمطورين لبناء أدوات CSS أخرى.
+
+
+  - key: picks.kilian_valkhof.name
+    t: Devtoolstips
+  - key: picks.kilian_valkhof.bio
+    t: منشئ Polypane، المتصفح المخصص للمطورين.
+  - key: picks.kilian_valkhof.description
+    t: |
+      أدوات المطورين في جميع المتصفحات قوية جدًا. تساعدك هذه النصائح القصيرة على الاستفادة القصوى منها أيًا كان المتصفح الذي تستخدمه.
+
+  - key: picks.ahmad_awais.name
+    t: |
+      `text-wrap: balance`
+  - key: picks.ahmad_awais.bio
+    t: نائب رئيس علاقات المطورين وعضو مؤسس في المجلس الاستشاري لمطوري Google
+  - key: picks.ahmad_awais.description
+    t: |
+      ينبغي للعناوين أن تكون جذابة وسهلة القراءة، حتى مع اختلاف أحجام الشاشات وصعوبة توقعها.
+      طالما عانيت من الكلمات المنفردة المزعجة في نهاية السطر (مرحبًا بالكلمات اليتيمة!)، لكن الحل هو `text-wrap: balance`؛ سطر واحد من السحر يعالج المشكلة!
+
+  - key: quiz.quiz_dave_shea
+    t: "السؤال 01"
+  - key: quiz.quiz_dave_shea.question
+    t: >
+      في مايو 2003، أطلق Dave Shea موقعًا أظهر مرونة CSS وقابليتها للتكيف. ما اسم ذلك الموقع؟
+  - key: options.quiz_dave_shea.css_playground
+    t: ملعب CSS
+  - key: options.quiz_dave_shea.style_jungle
+    t: غابة الأنماط
+  - key: options.quiz_dave_shea.css_zen_garden
+    t: CSS Zen Garden
+  - key: quiz.quiz_dave_shea.answer
+    t: >
+      ترك [CSS Zen Garden](https://www.csszengarden.com/) أثرًا كبيرًا حين أظهر ما يمكن تحقيقه بالفصل بين الترميز والتنسيق.
+  - key: quiz.quiz_dave_shea.description
+    aliasFor: quiz.quiz_dave_shea.question
+
+  - key: quiz.quiz_css_spec
+    t: "السؤال 02"
+  - key: quiz.quiz_css_spec.question
+    t: >
+      أي من هذه المنظمات تتولى صيانة مواصفات CSS؟
+  - key: options.quiz_css_spec.w3c
+    t: W3C
+  - key: options.quiz_css_spec.w3schools
+    t: W3Schools
+  - key: options.quiz_css_spec.mdn
+    t: MDN
+  - key: quiz.quiz_css_spec.answer
+    t: >
+      تتولى [مجموعة عمل CSS](https://www.w3.org/groups/wg/css) التابعة لـ W3C صيانة مواصفات CSS، ثم ينفذها مطورو المتصفحات.
+  - key: quiz.quiz_css_spec.description
+    aliasFor: quiz.quiz_css_spec.question
+
+
+  - key: about.content.css2023
+    t: >
+      أُجري استطلاع حالة CSS لعام 2023 من 15 يونيو إلى 15 يوليو 2023، وجمع 9,108 إجابات. تدير [Devographics](https://www.devographics.com/) الاستطلاع بمساعدة فريق من المساهمين والاستشاريين في البرمجيات مفتوحة المصدر.
+
+
+      صمم [Christopher Kirk-Nielsen](http://chriskirknielsen.com/) شعار حالة CSS وقميصها، وأعد رسومهما المتحركة.
+
+
+      ### أهداف الاستطلاع
+
+      أُنشئ هذا الاستطلاع، إلى جانب استطلاع [حالة JavaScript](https://stateofjs.com/)، لتحديد التوجهات القادمة في منظومة تطوير الويب ومساعدة المطورين على اتخاذ قراراتهم التقنية.
+
+
+      لذلك تركز هذه الاستطلاعات على توقع ما سيظهر خلال السنوات القليلة المقبلة بدلًا من تحليل ما هو شائع الآن، ولهذا لا تشمل دائمًا الميزات أو التقنيات الأكثر انتشارًا حاليًا.
+
+
+      كما يستخدم مطورو المتصفحات بيانات الاستطلاع لترتيب أولويات الميزات وتوجيه مبادرات مثل [Interop 2023](https://web.dev/interop-2023/).
+
+
+      ### تصميم الاستطلاع
+
+      تولت [Chen Hui Jing](https://chenhuijing.com/) قيادة تصميم الاستطلاع هذا العام، بفضل منحة تمويل من فريق Google Chrome. وكانت جميع أسئلة الاستطلاع اختيارية.
+
+      ### المشاركون في الاستطلاع
+
+      كان الاستطلاع متاحًا للجميع عبر الإنترنت، ولم يُستبعد المشاركون أو يُختاروا بأي طريقة. وجاء المشاركون أساسًا من مزيج ضم مشاركين في استطلاعات سابقة (أُبلغوا عبر قائمة بريدية مخصصة) وزوارًا من وسائل التواصل الاجتماعي.
+
+      ### تمويل المشروع
+
+      يأتي تمويل هذا المشروع من مصادر متعددة:
+
+      - **مبيعات القمصان**.
+
+      - **الروابط المدعومة**: يوفر شريكنا [Frontend Masters](https://frontendmasters.com/) روابط الموارد الموصى بها في أسفل كل صفحة.
+
+      - **المخططات المدعومة**: منذ العام الماضي، أصبح بإمكان أي شخص رعاية مخطط مباشرة بمبلغ 10 دولارات أو أكثر، وإظهار صورته الرمزية على Twitter بجواره.
+
+      - **Google**: خصص فريق [Google Chrome](https://www.google.com/chrome/) هذا العام ميزانية لتوظيف Lea للمساعدة في تصميم الاستطلاع، كما قدم لي تمويلًا مباشرًا لدعم عملي.
+
+      - **Nijibox**: وافقت [Nijibox](https://nijibox.jp/)، ومقرها اليابان، مشكورة على رعاية جهودي للمساعدة في جعل هذه الاستطلاعات السنوية أكثر استدامة.
+
+
+      ### لمحة تقنية
+
+      يمكنك الاطلاع [هنا](https://dev.to/sachagreif/how-the-devographics-surveys-are-run-2023-edition-1p6a) على لمحة تقنية أكثر تفصيلًا عن إدارة الاستطلاعات. شيفرتنا [مفتوحة المصدر](https://github.com/Devographics/Monorepo/).
+
+      ### الملاحظات
+
+
+      - [الإبلاغ عن مشكلة تقنية](https://github.com/Devographics/Monorepo/issues)
+
+      - [اقتراح فكرة للعام المقبل](https://github.com/Devographics/surveys/issues/193)
+
+      - [مسائل أخرى غير تقنية](https://github.com/Devographics/surveys/issues)
+
+      - [انضم إلى خادمنا على Discord](https://discord.gg/tuWRUWVyJs)
+
+
+  - key: faq.how_long_will_survey_take_css2023
+    t: كم يستغرق إكمال الاستطلاع؟
+  - key: faq.how_long_will_survey_take_css2023.description
+    t: >
+      يستغرق إكمال الاستطلاع نحو 10 إلى 15 دقيقة، بحسب عدد الأسئلة التي تجيب عنها (يمكن تخطي جميع الأسئلة).
+
+  - key: faq.learn_more_css2023
+    t: أين يمكنني معرفة المزيد؟
+  - key: faq.learn_more_css2023.description
+    t: يمكنك معرفة المزيد عن هذا الاستطلاع في [منشور الإعلان](https://dev.to/sachagreif/the-2023-state-of-css-survey-is-now-open-18bk).
+
+  - key: faq.survey_design_css2023
+    t: كيف صُمم هذا الاستطلاع؟
+  - key: faq.survey_design_css2023.description
+    t: >
+      بفضل منحة من [صندوق واجهات المستخدم](https://web.dev/ui-fund/) التابع لـ Google،
+      تمكنت [Chen Hui Jing](https://chenhuijing.com/) هذا العام من المساعدة في إدارة [عملية التصميم المفتوحة](https://github.com/Devographics/surveys/issues/84) للاستطلاع.
+
+  - key: faq.results_released_css2023
+    t: متى ستُنشر النتائج؟
+  - key: faq.results_released_css2023.description
+    t: يستمر الاستطلاع حتى 15 يوليو 2023، وستُنشر النتائج خلال الأسابيع التالية.
+
+  - key: general.css2023.survey_intro
+    t: |
+      لمساعدتك على مواكبة `:has()` و`@container` وسائر ميزات CSS الجديدة، نقدم هذا العام ميزة جديدة من عندنا: **قائمة القراءة**.
+
+      أثناء المشاركة في الاستطلاع، يمكنك حفظ أي ميزة تريدها والعودة لمعرفة المزيد عنها بعد إرسال إجاباتك.
+
+      تولت [Chen Hui Jing](https://chenhuijing.com/) قيادة تصميم الاستطلاع هذا العام، مستفيدة من العمل الذي أنجزته [Lea Verou](https://lea.verou.me/) العام الماضي. وكالعادة، ستؤدي ملاحظاتك دورًا أساسيًا في مساعدة مطوري المتصفحات على ترتيب خططهم والعمل نحو توافق أفضل بينها.
+
+      والآن، لنرَ كيف تطورت CSS حتى الآن في 2023!

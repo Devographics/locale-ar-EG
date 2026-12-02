@@ -1,9 +1,329 @@
 locale: ar-EG
 translations:
-  ###########################################################################
-  # Introduction
-  ###########################################################################
+
+  - key: general.results.description.css2022
+    t: إصدار 2022 من الاستطلاع السنوي حول أحدث التوجهات في منظومة CSS.
+
+  - key: general.css2022.js2022_banner
+    t: استطلاع حالة JS لعام 2022 مفتوح حاليًا، ويمكنك [المشاركة فيه الآن](https://survey.devographics.com/survey/state-of-js/2022?source=css2022)!
+
+  - key: general.css2022.results_intro
+    t: |
+     تتطور لغة CSS بوتيرة غير مسبوقة. لا نشهد فقط ميزات وخصائص جديدة، بل يتم إعادة تصميم وتحسين أسس اللغة نفسها بفضل ابتكارات مثل التداخل والطبقات المتتالية.
+
+     لحسن الحظ، حصلنا هذا العام على مساعدة من شخص في طليعة كل هذه التغييرات: قامت عضوة مجموعة عمل W3C [ليا فيرو](https://lea.verou.me/) باختيار أسئلة الاستطلاع لهذا العام، مع التركيز بشكل خاص على تسليط الضوء على ميزات CSS الجديدة والقادمة.
+
+     علاوة على ذلك، ستساعد نتائج الاستطلاع أيضًا موردي المتصفحات على تحديد أولويات خططهم والعمل على تحقيق توافق أفضل بين المتصفحات.
+
+      بعد الانتهاء من كل هذا، دعونا نرى كيف تطورت لغة CSS في عام 2022!
+
 
   - key: introduction.css2022
     t: |
-      CSS continues to evolve at a rapid pace.
+      <span class="first-letter">ظ</span>ننا أن CSS أصبحت بالفعل لغة قوية بفضل تطورات مثل Flexbox وGrid ومتغيرات CSS. لكن اتضح أن هذا لم يكن شكلها النهائي بعد.
+
+      محدد العنصر الأب، والتداخل الأصلي، واستعلامات الحاويات، وطبقات الشلال… إن قائمة الميزات القادمة قريبًا والتي ستغير قواعد اللعبة مذهلة حقًا.
+
+      لحسن الحظ، لدينا أفضل مرشدة يمكن أن نطلبها لعبور هذه المياه: تولت [Lea Verou](http://lea.verou.me/) قيادة تصميم استطلاع هذا العام، ونأمل أن يشمل الاستطلاع جميع الابتكارات الأساسية التي ينبغي لك معرفتها.
+
+      <span class="conclusion__byline">– Sacha Greif</span>
+
+      ملاحظة: أتحنا هذا العام للمشاركين إمكانية **إضافة تعليقات** على أي ميزة أو مكتبة يذكرها الاستطلاع! لا تنسَ الاطلاع على هذه التعليقات في الشريط الجانبي لكل مخطط.
+
+
+  - key: options.features_categories.layout
+    aliasFor: sections.layout.title
+  - key: options.features_categories.shapes_graphics
+    aliasFor: sections.shapes_graphics.title
+  - key: options.features_categories.interactions
+    aliasFor: sections.interactions.title
+  - key: options.features_categories.typography
+    aliasFor: sections.typography.title
+  - key: options.features_categories.accessibility
+    aliasFor: sections.accessibility.title
+  - key: options.features_categories.other_features
+    aliasFor: sections.other_features.title
+  - key: options.features_categories.colors
+    aliasFor: sections.colors.title
+  - key: options.features_categories.selectors
+    aliasFor: sections.selectors.title
+
+
+  - key: award.feature_adoption_delta_award.comment
+    t: |
+      تعد الخاصية `gap` إضافة مفيدة جدًا إلى Flexbox، لذا ليس مستغربًا أن تحقق **{value}** من التقدم في 2022.
+
+
+  - key: award.most_commented_feature_award.comment
+    t: مع **{value}** تعليقًا، لم تقترب أي ميزة أخرى من مقدار التفاعل الذي حققته Subgrid.
+
+  - key: award.tool_satisfaction_award.comment
+    t: |
+      من بين جميع حلول CSS-in-JS، كانت CSS Modules الوحيدة التي حافظت على معدل احتفاظ مرتفع للغاية بلغ **{value}**.
+
+
+  - key: award.most_write_ins_award.comment
+    t: |
+      مع **{value}** ذكرًا، كان متصفح Arc الأداة الأكثر ورودًا بفارق كبير في الأسئلة المفتوحة.
+
+
+  - key: conclusion.css2022
+    t: |
+      <span class="first-line">[في العام الماضي](https://2021.stateofcss.com/en-US/conclusion/)، توقع Kilian أن طريقة كتابة CSS على وشك أن تتغير إلى الأبد، وتؤكد نتائج هذا العام صحة توقعه.</span>
+
+      جمعت [Interop 2022](https://wpt.fyi/interop-2022) المتصفحات للعمل نحو الأهداف نفسها، وانتقلت عدة ميزات من «لن يحدث هذا أبدًا» إلى «هذا يحدث الآن». ويُعد محدد العنصر الأب (`:has()`) واستعلامات الحاويات (`@container`) من أبرز هذه الميزات. لسنوات، أُكد للمطورين استحالة ذلك بسبب آثار الأداء، لكن اتضح أن كليهما ممكن.
+
+      أما Subgrid فكانت دائمًا ضمن الخطط، لكنها تطلبت قدرًا كبيرًا من العمل. وهي مدعومة الآن في Firefox وSafari، ويجري تنفيذها بنشاط في Chrome، لذا من المرجح أن نشهد استخدامًا أكبر بكثير العام المقبل.
+
+      أتوقع أن يكون التداخل الأصلي ومعالجة الألوان نجمَي 2023.
+      فالتداخل هو حاليًا [السبب الرئيسي](https://twitter.com/leaverou/status/806936438797307904) لاستمرار استخدام الناس للمعالجات المسبقة، لذا سيكون الاعتماد عليه بشكل أصلي تحررًا كبيرًا.
+
+      كما سيصبح التعامل مع الألوان في CSS أكثر إثارة بكثير. يجري الآن تنفيذ مجموعة كبيرة من الميزات. وبحلول نهاية 2023، قد نتمكن من استخدام ألوان ذات نطاق واسع وألوان مستقلة عن الجهاز (`color()` و`lab()` و`lch()` و`oklab()` و`oklch()`)، مع إمكانية معالجتها بطرق أساسية عبر `color-mix()`.
+
+      تعني هذه التطورات مجتمعة أن 2023 سيكون على الأرجح عامًا مثيرًا جدًا لـ CSS. أتطلع إلى جميع التطبيقات الرائعة القادمة، سواء تحققت توقعاتي أم لا. يا له من وقت رائع لكتابة CSS!
+
+  - key: conclusion.css2022.bio
+    t: عضو مجموعة البنية التقنية في W3C، معهد MIT CSAIL
+
+
+  - key: picks.my_pick.css2022
+    t: "اختياري لعام 2022: "
+  - key: picks.intro
+    t: طلبنا من أعضاء مجتمع CSS مشاركة «اختيارهم لهذا العام»
+
+  - key: picks.david_east.name
+    t: الشبكة الفرعية في CSS
+  - key: picks.david_east.bio
+    t: مدافع عن البناء على الويب
+  - key: picks.david_east.description
+    t: |
+      تتيح Subgrid في CSS للعناصر الفرعية وراثة خصائص الشبكة من عناصرها الأب. وسرعان ما سيصبح ترتيب العناصر على خطوط الشبكة نفسها عبر الصفحة كلها أسهل بكثير.
+
+  - key: picks.bramus_van_damme.name
+    t: المحدِّد `:has()`
+  - key: picks.bramus_van_damme.bio
+    t: مهندس علاقات المطورين في Chrome لدى Google
+  - key: picks.bramus_van_damme.description
+    t: |
+      قد تعرف هذا المحدد باسم «محدد العنصر الأب»، لكن هذا الاسم لا ينصفه لأنه لا يصف إلا جزءًا صغيرًا مما يستطيع فعله. لقد غيّر هذا المحدد طريقة كتابتي لـ CSS تغييرًا جوهريًا.
+
+  - key: picks.kevin_j_powell.name
+    t: Jhey Tompkins
+  - key: picks.kevin_j_powell.bio
+    t: مبشّر بـ CSS
+  - key: picks.kevin_j_powell.description
+    t: |
+      يدفع Jhey باستمرار حدود ما يمكننا فعله باستخدام CSS عبر عروض توضيحية وCodePens ممتعة ومبهرة. ومع وصول كل هذه الميزات الجديدة إلى CSS مؤخرًا، يتصدر Jhey شرح طريقة عملها.
+
+  - key: picks.samuel_kraft.name
+    t: المحدِّد `:has()`
+  - key: picks.samuel_kraft.bio
+    t: مهندس تصميم
+  - key: picks.samuel_kraft.description
+    t: |
+      المحدد الجديد `:has()` قوي جدًا ويفتح إمكانات جديدة للتنسيق. وتشرح هذه المقالة الرائعة من Jen Simmons تفاصيله مع شروحات وأمثلة عملية.
+
+  - key: picks.josh_comeau.name
+    t: CSS الحديثة
+  - key: picks.josh_comeau.bio
+    t: مطوّر برمجيات ومعلّم
+  - key: picks.josh_comeau.description
+    t: |
+      تغيرت CSS كثيرًا خلال السنوات القليلة الماضية. وتوضح Stephanie كيف نستفيد من ميزات CSS الحديثة لحل المشكلات القديمة بطرق جديدة.
+
+  - key: picks.adam_argyle.name
+    t: المحدِّد `:has()`
+  - key: picks.adam_argyle.bio
+    t: علاقات المطورين في مجال UI/CSS لدى Google
+  - key: picks.adam_argyle.description
+    t: |
+      أصبحت CSS أقوى في تنسيق تفاعلات واجهة المستخدم بين المكونات. ولم نستكشف بعد إلا القليل من تأثير `:has()` على أنماطنا.
+
+  - key: picks.eric_w_bailey.name
+    t: «نسّق باستخدام محددات دلالية ذات حالة» بقلم Ben Myers
+  - key: picks.eric_w_bailey.bio
+    t: مدافع عن إمكانية الوصول ومهووس بـ CSS
+  - key: picks.eric_w_bailey.description
+    t: |
+      يوضح Ben كيف يمكن لمحددات سمات ARIA ربط المظهر بالحالة بطريقة بسيطة وفعالة.
+
+  - key: picks.michelle_barker.name
+    t: Interop 2022
+  - key: picks.michelle_barker.bio
+    t: كاتبة ومنشئة مدونة الواجهات الأمامية CSS { In Real Life }
+  - key: picks.michelle_barker.description
+    t: |
+      Interop تعاون بين جميع مطوري المتصفحات الرئيسية للاتفاق على 15 مجالًا أساسيًا للتنفيذ، بما يشمل ميزات CSS جديدة ستغير قواعد اللعبة مثل استعلامات الحاويات وطبقات الشلال ودوال الألوان.
+
+  - key: picks.gift_egwuenu.name
+    t: تعلّم CSS
+  - key: picks.gift_egwuenu.bio
+    t: مدافع عن المطورين في Cloudflare
+  - key: picks.gift_egwuenu.description
+    t: |
+      هذا هو المورد الذي أوصي به لكل من يريد تعلم CSS من الأساس، كما أستخدمه مرجعًا كلما احتجت إلى البحث عن خاصية CSS.
+
+  - key: picks.ahmad_shadeed.name
+    t: استعلامات الحاوية
+  - key: picks.ahmad_shadeed.bio
+    t: مؤلف [Debugging CSS](https://debuggingcss.com/) ويكتب في [ishadeed.com](http://ishadeed.com)
+  - key: picks.ahmad_shadeed.description
+    t: |
+      إذا كان عليّ اختيار أبرز ميزة في 2022، فستكون استعلامات الحاويات! لقد وصلت أخيرًا إلى متصفح مستقر بالقرب منك.
+
+
+  - key: picks.jen_simmons.name
+    t: المحدِّد `:has()`
+  - key: picks.jen_simmons.bio
+    t: مبشّرة بتقنيات الويب في Apple
+  - key: picks.jen_simmons.description
+    t: |
+      ظل «محدد العنصر الأب» من أكثر الميزات المطلوبة في CSS طوال عقدين. ثم ظهرت الفئة الزائفة `:has()` في 2022 على نحو مفاجئ تمامًا، لتحل هذه المشكلة وأكثر بكثير.
+
+  - key: picks.sara_soueidan.name
+    t: المحدِّد `:has()`
+  - key: picks.sara_soueidan.bio
+    t: مهندسة تصميم شامل مستقلة
+  - key: picks.sara_soueidan.description
+    t: |
+      تمنينا استعلامات الحاويات في CSS وانتظرناها طويلًا. ثم ظهرت `:has()` بعد ذلك بوقت قصير، وشعرت بأنها «كل ما لم نكن نعرف أننا طالما أردناه».
+
+  - key: picks.adam_wathan.name
+    t: متغيرات CSS الفارغة
+  - key: picks.adam_wathan.bio
+    t: منشئ Tailwind CSS
+  - key: picks.adam_wathan.description
+    t: |
+      لا يعرف كثيرون أن `--my-var: ;` صياغة CSS صالحة تمامًا، وأنها أكثر فائدة بكثير مما تظن. نستخدمها باستمرار في Tailwind CSS لتقسيم خاصية CSS واحدة إلى عدة أصناف.
+
+
+  - key: picks.kilian_valkhof.name
+    t: Interop 2022
+  - key: picks.kilian_valkhof.bio
+    t: مطور ويب ومنشئ Polypane
+  - key: picks.kilian_valkhof.description
+    t: |
+      بدأت هذه المبادرة في 2021 باسم Compat 2021، حين شرع مطورو محركات المتصفحات في تنسيق الميزات التي يمنحونها الأولوية. ولا يقتصر أثر ذلك على سد الفجوات بين المتصفحات، بل يسرّع أيضًا وصول ميزات جديدة مثل `@layer` إليها.
+
+  - key: about.content.css2022
+    t: >
+      أُجري استطلاع حالة CSS لعام 2022 من 1 أكتوبر إلى 1 نوفمبر 2022، وجمع 14,310 إجابة. أدير الاستطلاع أنا [Sacha Greif](https://sachagreif.com/) بمساعدة فريق من المساهمين والاستشاريين في البرمجيات مفتوحة المصدر.
+
+      أعدنا استخدام شعار هذا العام وقميصه من العام الماضي، حين صممهما [Christopher Kirk-Nielsen](http://chriskirknielsen.com/) وأعد رسومهما المتحركة.
+
+      ### أهداف الاستطلاع
+
+      أُنشئ هذا الاستطلاع، إلى جانب استطلاع [حالة JavaScript](https://stateofjs.com/)، لتحديد التوجهات القادمة في منظومة تطوير الويب ومساعدة المطورين على اتخاذ قراراتهم التقنية.
+
+      لذلك تركز هذه الاستطلاعات على توقع ما سيظهر خلال السنوات القليلة المقبلة بدلًا من تحليل ما هو شائع الآن، ولهذا لا تشمل دائمًا الميزات أو التقنيات الأكثر انتشارًا حاليًا.
+
+      كما يستخدم مطورو المتصفحات بيانات الاستطلاع لترتيب أولويات الميزات وتوجيه مبادرات مثل [Interop 2022](https://wpt.fyi/interop-2022).
+
+      ### تصميم الاستطلاع
+
+      تولت [Lea Verou](https://lea.verou.me/) هذا العام قيادة تصميم الاستطلاع بفضل منحة تمويل من فريق Google Chrome، وأُديرت العملية علنًا [على GitHub](https://github.com/orgs/Devographics/projects/1). وكانت جميع أسئلة الاستطلاع اختيارية.
+
+      وإضافة إلى ذلك، سننسق مستقبلًا تصميم الاستطلاع ومراجعته وملاحظاته عبر [قائمة بريدية لمجموعة العمل](https://www.devographics.com/working-group/).
+
+      ### المشاركون في الاستطلاع
+
+      كان الاستطلاع متاحًا للجميع عبر الإنترنت، ولم يُستبعد المشاركون أو يُختاروا بأي طريقة. وجاء المشاركون أساسًا من مزيج ضم مشاركين في استطلاعات سابقة (أُبلغوا عبر قائمة بريدية مخصصة) وزوارًا من وسائل التواصل الاجتماعي.
+
+      ### تمويل المشروع
+
+      يأتي تمويل هذا المشروع من مصادر متعددة:
+
+      - **مبيعات القمصان**.
+
+      - **الروابط المدعومة**: يوفر شريكنا [Frontend Masters](https://frontendmasters.com/) روابط الموارد الموصى بها في أسفل كل صفحة.
+
+      - **المخططات المدعومة**: منذ العام الماضي، أصبح بإمكان أي شخص رعاية مخطط مباشرة بمبلغ 10 دولارات أو أكثر، وإظهار صورته الرمزية على Twitter بجواره.
+
+      - **Google**: خصص فريق [Google Chrome](https://www.google.com/chrome/) هذا العام ميزانية لتوظيف Lea للمساعدة في تصميم الاستطلاع، كما قدم لي تمويلًا مباشرًا لدعم عملي.
+
+      - **Nijibox**: وافقت [Nijibox](https://nijibox.jp/)، ومقرها اليابان، مشكورة على رعاية جهودي للمساعدة في جعل هذه الاستطلاعات السنوية أكثر استدامة.
+
+      ### لمحة تقنية
+
+      يمكنك الاطلاع [هنا](https://dev.to/sachagreif/how-the-state-of-js-css-surveys-are-run-4lnb) على لمحة تقنية أكثر تفصيلًا عن إدارة الاستطلاعات. شيفرتنا [مفتوحة المصدر](https://github.com/Devographics/Monorepo/).
+
+      - **جمع البيانات**: تطبيق [Next.js](https://nextjs.org/) يعمل على [Vercel](https://vercel.com/).
+
+      - **تخزين البيانات ومعالجتها**: MongoDB وتجميعات MongoDB تعمل على [MongoDB Atlas](https://cloud.mongodb.com/).
+
+      - **واجهة API للبيانات**: واجهة GraphQL API باستخدام Node.js تعمل على [Render](https://render.com/).
+
+      - **موقع النتائج**: تطبيق React باستخدام [Gatsby](https://www.gatsbyjs.com/) يعمل على [Netlify](https://netlify.com/).
+
+      - **تصوير البيانات**: مكتبة تصوير البيانات [Nivo](https://nivo.rocks/) لـ React.
+
+      - **الخطوط**: [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono) و[Bebas Neue](https://fonts.google.com/specimen/Bebas+Neue).
+
+      ### الملاحظات
+
+      - [الإبلاغ عن مشكلة تقنية](https://github.com/Devographics/Monorepo/issues)
+      - [اقتراح فكرة للعام المقبل](https://github.com/Devographics/surveys/issues/66)
+      - [مسائل أخرى غير تقنية](https://github.com/Devographics/surveys/issues)
+      - [انضم إلى خادمنا على Discord](https://discord.gg/tuWRUWVyJs)
+      - [انضم إلى مجموعة عمل Devographics](https://www.devographics.com/working-group/) للمشاركة في تصميم الاستطلاعات المستقبلية ومراجعتها.
+
+  - key: options.other_pain_points_freeform.css_nesting
+    aliasFor: features.css_nesting
+  - key: options.other_pain_points_freeform.select
+    t: اختيار
+  - key: options.other_pain_points_freeform.functions
+    t: الدوال
+
+  - key: options.interoperability_features_freeform.at_container
+    aliasFor: features.at_container
+  - key: options.interoperability_features_freeform.flexbox_gap
+    aliasFor: features.flexbox_gap
+  - key: options.interoperability_features_freeform.css_nesting
+    aliasFor: features.css_nesting
+  - key: options.interoperability_features_freeform.viewport_units
+    aliasFor: features.viewport_units
+  - key: options.interoperability_features_freeform.ios
+    t: iOS
+  - key: options.interoperability_features_freeform.functions
+    t: الدوال
+  - key: options.interoperability_features_freeform.internet_explorer
+    t: Internet Explorer
+
+  - key: options.missing_features_freeform.css_nesting
+    aliasFor: features.css_nesting
+  - key: options.missing_features_freeform.select
+    t: اختيار
+  - key: options.missing_features_freeform.at_container
+    aliasFor: features.at_container
+  - key: options.missing_features_freeform.functions
+    t: الدوال
+  - key: options.missing_features_freeform.svg
+    t: SVG
+
+  - key: faq.learn_more_css2022
+    t: أين يمكنني معرفة المزيد؟
+  - key: faq.learn_more_css2022.description
+    t: يمكنك معرفة المزيد عن [استطلاع العام الماضي هنا](https://2021.stateofcss.com/en-US/about/).
+
+  - key: faq.survey_design_css2022
+    t: كيف صُمم هذا الاستطلاع؟
+  - key: faq.survey_design_css2022.description
+    t: بفضل منحة من [صندوق واجهات المستخدم](https://web.dev/ui-fund/) التابع لـ Google، تمكنت [Lea Verou](https://lea.verou.me/) هذا العام من تولي القيادة وإدارة [عملية تصميم الاستطلاع المفتوحة](https://github.com/orgs/Devographics/projects/1/views/1) على GitHub.
+
+  - key: faq.results_released_css2022
+    t: متى ستُنشر النتائج؟
+  - key: faq.results_released_css2022.description
+    t: يستمر الاستطلاع حتى نهاية أكتوبر 2022، وستُنشر النتائج في أوائل نوفمبر.
+
+  - key: faq.data_used_css2022
+    t: كيف ستُستخدم هذه البيانات؟
+  - key: faq.data_used_css2022.description
+    t: ستُنشر جميع البيانات المجموعة للعامة، لتصبح موردًا للمطورين يسترشدون به في خياراتهم التقنية، ولمطوري المتصفحات الذين يستخدمونها لترتيب مجالات التركيز وتوجيه خططهم.
+
+  - key: general.css2022.survey_intro
+    t: |
+      تواصل CSS التقدم بوتيرة غير مسبوقة. لحسن الحظ، تلقينا هذا العام مساعدة من إحدى الرائدات في هذه التغييرات: تولت [Lea Verou](https://lea.verou.me/) اختيار أسئلة هذا العام مع تركيز خاص على إبراز ميزات CSS الجديدة والقادمة.
+
+      إضافة إلى ذلك، ستساعد نتائج الاستطلاع مطوري المتصفحات على ترتيب أولويات خططهم والعمل نحو توافق أفضل بينها.
+
+      والآن، لنرَ كيف تطورت CSS في 2022!
