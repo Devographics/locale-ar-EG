@@ -7,456 +7,676 @@ translations:
 
   - key: general.state_of_css.intro
     t: >
-      CSS is evolving faster than ever.
+      تتطور لغة CSS بوتيرة أسرع من أي وقت مضى.
 
 
-      Flexbox, Grid, Multi-Column… To say nothing of whole new paradigms like CSS-in-JS.
+      Flexbox، Grid، Multi-Column... ناهيك عن النماذج الجديدة كليًا مثل CSS-in-JS.
+
+      وبعد نجاح استطلاعنا السنوي حول حالة جافا سكريبت，
+      قررنا خوض غمار عالم الأنماط والاختيارات. نأمل أن تساعدونا.
+      نساعدك على تحديد أحدث الاتجاهات، ومعرفة الأدوات التي يجب تعلمها واستخدامها لاحقًا!
 
 
-      So after the success of our annual State Of JavaScript survey,
-      we’ve decided to take on the world of styles and selectors. We're hoping you’ll help
-      us identify the latest trends, and figure out what tools to learn and use next!
+  - key: general.state_of_css.description
+    t: الاستطلاع السنوي للمطورين حول أحدث التوجهات في CSS
 
-  - key: general.results.description
-    t: The annual survey about the latest trends in CSS.
+
+  - key: tshirt.description.state_of_css
+    t: |
+      ## ادعم الاستطلاع بارتداء قميص حالة CSS
+
+      مع جودة الفيديو الرديئة وأشرطة الفيديو الضخمة والحاجة إلى إرجاعها، ليس هناك الكثير مما نفتقده من حقبة VHS. لكننا نفتقد فعلًا التصاميم الرائعة من التسعينيات التي كانت تزيّن أشرطة VHS الفارغة.
+
+      والآن، بفضل موهبة Christopher Kirk-Nielsen، يمكنك الاستمتاع بهذا الطابع القديم الرائع والاحتفاء بحبك لـ CSS في الوقت نفسه!
 
   ###########################################################################
   # Sections
-  ###########################################################################
-
+  #########################################################################
   - key: sections.layout.title
-    t: Layout
+    t: التخطيط
+    aliases:
+      - pain_points.layout_pain_points.short
   - key: sections.layout.description
-    t: How do you position elements on the screen?
+    t: كيف تحدد مواضع العناصر على الشاشة؟
 
   - key: sections.shapes_graphics.title
-    t: Shapes & Graphics
+    t: الأشكال والرسومات
+    aliases:
+      - pain_points.shapes_graphics_pain_points.short
   - key: sections.shapes_graphics.description
-    t: Controlling the shape and display of elements.
+    t: التحكم في أشكال العناصر وطريقة عرضها.
 
   - key: sections.interactions.title
-    t: Interactions
+    t: التفاعلات
+    aliases:
+      - pain_points.interactions_pain_points.short
   - key: sections.interactions.description
-    t: Controlling how the user interacts with the page.
+    t: التحكم في كيفية تفاعل المستخدم مع الصفحة.
 
   - key: sections.typography.title
-    t: Typography
+    t: الطباعة
+    aliases:
+      - pain_points.typography_pain_points.short
   - key: sections.typography.description
-    t: Setting and laying out text.
+    t: تنسيق النصوص وترتيبها.
 
   - key: sections.animations_transforms.title
-    t: Animations & Transforms
+    t: الحركات والتحويلات
+    aliases:
+      - pain_points.animations_transforms_pain_points.short
   - key: sections.animations_transforms.description
-    t: Animating and transforming elements.
+    t: تحريك العناصر وتحويلها.
 
   - key: sections.accessibility.title
-    t: Accessibility
+    t: إمكانية الوصول
+    aliases:
+      - pain_points.accessibility_pain_points.short
   - key: sections.accessibility.description
-    t: Accessibility features and techniques.
+    t: ميزات وتقنيات إمكانية الوصول.
 
   - key: sections.media_queries.title
-    t: Media Queries
+    t: استعلامات الوسائط
+    aliases:
+      - pain_points.media_queries_pain_points.short
   - key: sections.media_queries.description
-    t: Ways of adapting your site to the user's device or preferences.
+    t: طرق تكييف موقعك مع جهاز المستخدم أو تفضيلاته.
+
+  - key: sections.selectors.title
+    t: المحدِّدات
+    aliases:
+      - pain_points.selectors_pain_points.short
+  - key: sections.selectors.description
+    t: محدِّدات CSS.
+
+  - key: sections.colors.title
+    t: الألوان
+    aliases:
+      - pain_points.colors_pain_points.short
+  - key: sections.colors.description
+    t: الميزات المتعلقة بالألوان.
+
+  - key: sections.javascript_apis.title
+    t: واجهات JavaScript البرمجية
+    aliases:
+      - pain_points.javascript_apis_pain_points.short
+  - key: sections.javascript_apis.description
+    t: واجهات JavaScript البرمجية المستخدمة للتحكم في CSS أو استكمالها.
 
   - key: sections.other_features.title
-    t: Other Features
+    t: ميزات أخرى
+    aliases:
+      - pain_points.other_features_pain_points.short
   - key: sections.other_features.description
-    t: Other CSS features.
+    t: ميزات CSS أخرى.
+
+  - key: sections.math_features.title
+    t: الرياضيات
+    aliases:
+      - pain_points.math_features_pain_points.short
+  - key: sections.math_features.description
+    t: ميزات الرياضيات.
 
   - key: sections.units_selectors.title
-    t: Units & Selectors
+    t: الوحدات والمحدِّدات
   - key: sections.units_selectors.description
-    t: Test your knowledge of CSS units and selectors.
+    t: اختبر معرفتك بوحدات CSS ومحدِّداتها.
 
   - key: sections.pre_post_processors.title
-    t: Pre-/Post-processors
+    t: المعالجات المسبقة واللاحقة
   - key: sections.pre_post_processors.description
-    t: Utilities that augment CSS.
+    t: أدوات مساعدة توسّع إمكانات CSS.
 
   - key: sections.pre_post_processors_others.title
-    t: Other Pre-/Post-processors
+    t: معالجات مسبقة ولاحقة أخرى
 
   - key: sections.css_frameworks.title
-    t: CSS Frameworks
+    t: أُطر عمل CSS
   - key: sections.css_frameworks.description
-    t: Libraries that give you pre-made components and styles.
+    t: أُطر عمل ومكتبات توفر مكونات أو أنماطًا جاهزة.
 
   - key: sections.css_frameworks_others.title
-    t: Other CSS Frameworks
+    t: أُطر عمل CSS أخرى
 
   - key: sections.css_methodologies.title
-    t: CSS Methodologies
+    t: منهجيات CSS
   - key: sections.css_methodologies.description
-    t: Codified ways to write cleaner CSS.
+    t: طرق موحّدة لكتابة CSS أكثر تنظيمًا.
 
   - key: sections.css_methodologies_others.title
-    t: Other CSS Methodologies.
+    t: منهجيات CSS أخرى.
 
   - key: sections.css_in_js.title
     t: CSS-in-JS
   - key: sections.css_in_js.description
-    t: Libraries that help integrate CSS into JavaScript code.
+    t: مكتبات تساعد على دمج CSS في شيفرة JavaScript.
 
   - key: sections.css_in_js_others.title
-    t: Other CSS-in-JS Libraries.
+    t: مكتبات CSS-in-JS أخرى.
 
   - key: sections.tools_others.title
-    t: Other Tools
+    t: أدوات أخرى
   - key: sections.tools_others.description
-    t: Other CSS tools.
+    t: أدوات CSS أخرى.
 
   - key: sections.environments.title
-    t: Environments
+    t: البيئات
   - key: sections.environments.description
-    t: Which environments and accessibility concerns do you consider when writing CSS?
+    t: ما البيئات واعتبارات إمكانية الوصول التي تراعيها عند كتابة CSS؟
 
-  ###########################################################################
-  # Options
-  ###########################################################################
+  - key: sections.usage_css.title
+    t: استخدام CSS
+  - key: sections.usage_css.description
+    t: كيفية استخدامك لـ CSS.
 
-  # CSS for print
+  - key: sections.resources_css.title
+    t: المصادر
+  - key: sections.resources_css.description
+    t: ما مصادر CSS التي تستعين بها؟
+
+
+  - key: sections.other_tools.title
+    t: أدوات أخرى
+  - key: sections.other_tools.description
+    t: أدوات أخرى متعلقة بـ CSS.
+
+
+  - key: features.layout_pain_points
+    t: تحديات التخطيط
+    aliases:
+      - pain_points.layout_pain_points
+  - key: features.layout_pain_points.question
+    t: ما أبرز التحديات التي تواجهك في CSS والمتعلقة بالتخطيط؟
+    aliases:
+      - pain_points.layout_pain_points.question
+
+  - key: features.shapes_graphics_pain_points
+    t: تحديات الأشكال والرسومات
+    aliases:
+      - pain_points.shapes_graphics_pain_points
+  - key: features.shapes_graphics_pain_points.question
+    t: ما أبرز التحديات التي تواجهك في CSS والمتعلقة بالأشكال والرسومات؟
+    aliases:
+      - pain_points.shapes_graphics_pain_points.question
+
+  - key: features.interactions_pain_points
+    t: تحديات التفاعلات
+    aliases:
+      - pain_points.interactions_pain_points
+  - key: features.interactions_pain_points.question
+    t: ما أبرز التحديات التي تواجهك في CSS والمتعلقة بالتفاعلات؟
+    aliases:
+      - pain_points.interactions_pain_points.question
+
+  - key: features.typography_pain_points
+    t: تحديات الطباعة
+    aliases:
+      - pain_points.typography_pain_points
+  - key: features.typography_pain_points.question
+    t: ما أبرز التحديات التي تواجهك في CSS والمتعلقة بالطباعة؟
+    aliases:
+      - pain_points.typography_pain_points.question
+
+  - key: features.animations_transforms_pain_points
+    t: تحديات الحركات والتحويلات
+    aliases:
+      - pain_points.animations_transforms_pain_points
+  - key: features.animations_transforms_pain_points.question
+    t: ما أبرز التحديات التي تواجهك في CSS والمتعلقة بالحركات والتحويلات؟
+    aliases:
+      - pain_points.animations_transforms_pain_points.question
+
+  - key: features.colors_pain_points
+    t: تحديات الألوان
+    aliases:
+      - pain_points.colors_pain_points
+
+  - key: features.colors_pain_points.question
+    t: ما أبرز التحديات التي تواجهك في CSS والمتعلقة بالتعامل مع الألوان؟
+    aliases:
+      - pain_points.colors_pain_points.question
+
+  - key: features.other_features_pain_points
+    t: تحديات الميزات الأخرى
+    aliases:
+      - pain_points.other_features_pain_points
+  - key: features.other_features_pain_points.question
+    t: ما أبرز التحديات التي تواجهك في CSS والمتعلقة بالميزات المذكورة أعلاه؟
+    aliases:
+      - pain_points.other_features_pain_points.question
+
+  - key: features.accessibility_pain_points
+    t: تحديات إمكانية الوصول
+    aliases:
+      - pain_points.accessibility_pain_points
+  - key: features.accessibility_pain_points.question
+    t: ما أبرز التحديات التي تواجهك في CSS والمتعلقة بإمكانية الوصول؟
+    aliases:
+      - pain_points.accessibility_pain_points.question
+
+  - key: features.math_features_pain_points
+    t: تحديات ميزات الرياضيات
+    aliases:
+      - pain_points.math_features_pain_points
+  - key: features.math_features_pain_points.question
+    t: ما أبرز التحديات التي تواجهك في CSS والمتعلقة بميزات الرياضيات؟
+    aliases:
+      - pain_points.math_features_pain_points.question
+
+  - key: features.flexbox_issues
+    t: مشكلات Flexbox
+  - key: features.height_issues
+    t: مشكلات الارتفاع
+  - key: features.overflow_issues
+    t: مشكلات تجاوز المحتوى
+  - key: features.positioning_issues
+    t: مشكلات تحديد المواضع
+  - key: features.alignment_issues
+    t: مشكلات المحاذاة
+  - key: features.centering_issues
+    t: مشكلات التوسيط
+  - key: features.z_index_issues
+    t: مشكلات z-index
+  - key: features.table_layouts_issues
+    t: مشكلات تخطيط الجداول
+
+  - key: features.shape_issues
+    t: مشكلات رسم الأشكال
+  - key: features.svg_issues
+    t: مشكلات SVG
+  - key: features.gradient_issues
+    t: مشكلات التدرجات
+    aliases:
+      - features.gradients_issues
+
+  - key: features.theming_issues
+    t: مشكلات السمات
+  - key: features.contrast_issues
+    t: مشكلات التباين
+  - key: features.dark_mode_issues
+    t: مشكلات الوضع الداكن
+  - key: features.color_spaces_issues
+    t: مشكلات فضاءات الألوان
+  - key: features.color_variables_issues
+    t: مشكلات متغيرات الألوان
+  - key: features.color_manipulation_issues
+    t: مشكلات معالجة الألوان
+  - key: features.color_syntax_issues
+    t: مشكلات صياغة الألوان
+  - key: features.new_color_spaces_adoption_issues
+    t: بطء اعتماد فضاءات الألوان الجديدة
+
+  - key: features.scrolling_issues
+    t: مشكلات التمرير
+  - key: features.scrollbar_issues
+    t: مشكلات أشرطة التمرير
+
+  - key: features.line_height_issues
+    t: |
+      مشكلات `line-height`
+  - key: features.font_sizing_issues
+    t: مشكلات أحجام الخطوط
+
+  - key: features.handling_units
+    t: التعامل مع الوحدات
+  - key: features.math_is_hard
+    t: صعوبات العمليات الحسابية
+  - key: features.lack_of_random_function
+    t: |
+      غياب الدالة `random()`
+
+
+  - key: features.excessive_tailwind_use
+    t: الإفراط في استخدام Tailwind
+
+
   - key: options.css_for_print.0
-    t: I (almost) never write print styles
+    t: لا أكتب أنماط الطباعة تقريبًا أبدًا
   - key: options.css_for_print.0.short
-    t: Never
+    t: أبدًا
 
   - key: options.css_for_print.1
-    t: I occasionally write print styles
+    t: أكتب أنماط الطباعة أحيانًا
   - key: options.css_for_print.1.short
-    t: Occasionally
+    t: أحيانًا
 
   - key: options.css_for_print.2
-    t: I write print styles as part of most projects
+    t: أقوم بكتابة أنماط الطباعة كجزء من معظم المشاريع
   - key: options.css_for_print.2.short
-    t: Often
+    t: غالبًا
 
   - key: options.css_for_print.3
-    t: I focus mainly on CSS for print
+    t: أركز بشكل أساسي على CSS للطباعة
   - key: options.css_for_print.3.short
-    t: Mainly
+    t: بشكل أساسي
 
-  # CSS for email
   - key: options.css_for_email.0
-    t: I (almost) never write CSS for email clients
+    t: لا أكتب CSS لعملاء البريد الإلكتروني تقريبًا أبدًا
   - key: options.css_for_email.0.short
-    t: Never
+    t: أبدًا
 
   - key: options.css_for_email.1
-    t: I occasionally write CSS for email clients
+    t: أكتب CSS لعملاء البريد الإلكتروني أحيانًا
   - key: options.css_for_email.1.short
-    t: Occasionally
+    t: أحيانًا
 
   - key: options.css_for_email.2
-    t: I write CSS for email clients as part of most projects
+    t: أكتب CSS لعملاء البريد الإلكتروني ضمن معظم المشاريع
   - key: options.css_for_email.2.short
-    t: Often
+    t: غالبًا
 
   - key: options.css_for_email.3
-    t: I focus mainly on CSS for email clients
+    t: أركز بشكل أساسي على CSS لعملاء البريد الإلكتروني
   - key: options.css_for_email.3.short
-    t: Mainly
+    t: بشكل أساسي
 
-  # what do you use CSS for?
   - key: options.what_do_you_use_css_for.marketing_sites
-    t: Marketing sites & landing pages
+    t: مواقع التسويق والصفحات المقصودة
   - key: options.what_do_you_use_css_for.design_systems
-    t: Design systems
+    t: أنظمة التصميم
   - key: options.what_do_you_use_css_for.blogs
-    t: Blogs or other text-heavy sites
+    t: المدونات والمواقع كثيرة النصوص
   - key: options.what_do_you_use_css_for.web_apps
-    t: Web apps
+    t: تطبيقات الويب
   - key: options.what_do_you_use_css_for.mobile_apps
-    t: Mobile apps
+    t: تطبيقات الهاتف المحمول
   - key: options.what_do_you_use_css_for.css_art
-    t: CSS art & illustrations
+    t: فن CSS والرسوم التوضيحية
   - key: options.what_do_you_use_css_for.emails
-    t: Emails
+    t: رسائل البريد الإلكتروني
   - key: options.what_do_you_use_css_for.printed_documents
-    t: Printed documents
+    t: المستندات المطبوعة
+  - key: options.what_do_you_use_css_for.pdf_documents
+    t: مستندات PDF
+  - key: options.what_do_you_use_css_for.desktop_apps
+    t: تطبيقات سطح المكتب
 
-  # CSS pain points
+  - key: options.what_do_you_use_css_for.e_commerce
+    t: التجارة الإلكترونية
+  - key: options.what_do_you_use_css_for.websites
+    t: مواقع الويب
+  - key: options.what_do_you_use_css_for.games
+    t: الألعاب
+  - key: options.what_do_you_use_css_for.portfolio
+    t: معرض الأعمال
+  - key: options.what_do_you_use_css_for.extensions
+    t: إضافات المتصفح
+  - key: options.what_do_you_use_css_for.desktop
+    t: سطح المكتب
+
   - key: options.css_pain_points.browser_interoperability
-    t: Browser Compatibility
+    t: التوافق بين المتصفحات
   - key: options.css_pain_points.browser_interoperability.description
-    t: Differences between Chrome, Safari, Firefox, etc.
+    t: الاختلافات بين Chrome وSafari وFirefox وغيرها.
   - key: options.css_pain_points.interactions
-    t: Interactions
+    t: التفاعلات
   - key: options.css_pain_points.interactions.description
-    t: Responding to user input or other events (scroll, hover, etc.).
+    t: الاستجابة لإدخالات المستخدم أو للأحداث الأخرى (التمرير والتحويم وغيرها).
   - key: options.css_pain_points.architecture
-    t: Architecture & Maintenance
+    t: البنية والصيانة
   - key: options.css_pain_points.architecture.description
-    t: File organization, dead code elimination, refactoring, etc.
+    t: تنظيم الملفات وإزالة الشيفرة غير المستخدمة وإعادة الهيكلة وغيرها.
   - key: options.css_pain_points.layout_positioning
-    t: Layout & Positioning
+    t: التخطيط وتحديد المواضع
   - key: options.css_pain_points.layout_positioning.description
-    t: Setting up layouts and making sure elements go where you want them to.
+    t: إنشاء التخطيطات والتأكد من ظهور العناصر في المواضع المطلوبة.
   - key: options.css_pain_points.scoping_specificity
-    t: Scoping & Specificity
+    t: النطاق ودرجة التخصيص
   - key: options.css_pain_points.scoping_specificity.description
-    t: Dealing with the cascade, overriding styles, etc.
+    t: التعامل مع التتالي وتجاوز الأنماط وغيرها.
   - key: options.css_pain_points.responsive_design
-    t: Responsive Design
+    t: التصميم المتجاوب
   - key: options.css_pain_points.responsive_design.description
-    t: Adapting layouts and designs for different form factors.
+    t: تكييف التخطيطات والتصاميم مع أحجام وأشكال الشاشات المختلفة.
   - key: options.css_pain_points.form_elements_styling
-    t: Form Elements Styling
+    t: تنسيق عناصر النماذج
   - key: options.css_pain_points.form_elements_styling.description
-    t: Customizing how form elements look and behave.
+    t: تخصيص مظهر عناصر النماذج وسلوكها.
   - key: options.css_pain_points.performance_issues
-    t: Performance Issues
+    t: مشكلات الأداء
   - key: options.css_pain_points.performance_issues.description
-    t: Dealing with scrolling jank, making animations smoother, etc.
+    t: معالجة تقطع التمرير وتحسين سلاسة الحركات وغيرها.
 
-  # CSS missing features (same as features section)
+  - key: options.css_pain_points.accessibility
+    t: إمكانية الوصول
+  - key: options.css_pain_points.accessibility.description
+    t: الحفاظ على سهولة الوصول إلى المحتوى
+  - key: options.css_pain_points.animations
+    t: Animations
+  - key: options.css_pain_points.animations.description
+    t: إنشاء الحركات والانتقالات
+
   - key: options.css_missing_features.nesting
-    t: Nesting
+    t: التداخل
   - key: options.css_missing_features.nesting.description
-    t: Being able to nest styles in native CSS.
+    t: إمكانية تداخل الأنماط في CSS الأصلي.
   - key: options.css_missing_features.parent_selector
-    t: Parent Selector
+    t: محدِّد العنصر الأب
   - key: options.css_missing_features.parent_selector.description
-    t: The ability to target a parent element based on its children.
+    t: إمكانية استهداف عنصر أب بناءً على عناصره الأبناء.
   - key: options.css_missing_features.browser_support
-    t: Browser Support
+    aliasFor: features.browser_support
   - key: options.css_missing_features.browser_support.description
-    t: Better browser support for existing features.
+    t: دعم أفضل للميزات الحالية في المتصفحات.
   - key: options.css_missing_features.mixins
-    t: Mixins
+    t: المزائج
   - key: options.css_missing_features.mixins.description
-    t: Group and reuse definitions dynamically.
+    t: تجميع التعريفات وإعادة استخدامها ديناميكيًا.
   - key: options.css_missing_features.color_functions
-    t: Color Functions
+    aliasFor: features.color_functions
   - key: options.css_missing_features.color_functions.description
-    t: Functions for manipulating color values.
+    aliasFor: features.color_functions.description
   - key: options.css_missing_features.container_queries
-    t: Container Queries
+    t: استعلامات الحاوية
   - key: options.css_missing_features.container_queries.description
-    t: Being able to write styles based on the parent container's dimensions.
+    t: إمكانية كتابة الأنماط استنادًا إلى أبعاد الحاوية الأب.
   - key: options.css_missing_features.scoping
-    t: Scoping
+    t: تحديد النطاق
   - key: options.css_missing_features.scoping.description
-    t: The ability to be more specific about where your styles are applied.
+    t: إمكانية تحديد المواضع التي تُطبّق فيها أنماطك بدقة أكبر.
   - key: options.css_missing_features.subgrid
-    t: Subgrid
+    t: الشبكة الفرعية
   - key: options.css_missing_features.subgrid.description
-    t: Nesting deeper-level subgrids into a parent grid.
+    t: تداخل شبكات فرعية أعمق داخل شبكة أب.
 
-  ###########################################################################
-  # Features
-  ###########################################################################
+  - key: options.css_missing_features.native_visually_hidden
+    t: محتوى مخفي بصريًا
+  - key: options.css_missing_features.native_visually_hidden.description
+    t: دعم أصلي للمحتوى المخفي بصريًا.
 
-  # layout
+  - key: options.css_missing_features.generated_content_alt_text
+    t: النص البديل للمحتوى المُنشأ
+  - key: options.css_missing_features.generated_content_alt_text.description
+    t: إضافة نص بديل إلى المحتوى المُنشأ باستخدام (`::before` و`::after`).
 
-  - key: features.grid
-    t: CSS Grid
-  - key: features.subgrid
-    t: Subgrid
+  - key: options.css_missing_features.animate_to_auto
+    t: التحريك إلى `auto`
+  - key: options.css_missing_features.animate_to_auto.description
+    t: تحريك بُعد العنصر إلى القيمة `auto`.
+
+  - key: options.css_missing_features.anchored_positioning
+    t: تحديد المواضع بالارتكاز
+  - key: options.css_missing_features.anchored_positioning.description
+    t: تحديد مواضع العناصر نسبةً إلى حواف أي عنصر آخر.
+
+  - key: options.css_missing_features.wrapping_detection
+    t: اكتشاف الالتفاف
+  - key: options.css_missing_features.wrapping_detection.description
+    t: اكتشاف انتقال عنصر Flex أو Grid إلى سطر آخر.
+
+  - key: options.css_missing_features.more_pseudo_elements
+    t: عناصر زائفة إضافية
+  - key: options.css_missing_features.more_pseudo_elements.description
+    t: إمكانية استخدام أكثر من عنصرين زائفين لكل عنصر.
+
+  - key: options.css_missing_features.svg_in_css
+    t: SVG داخل CSS
+  - key: options.css_missing_features.svg_in_css.description
+    t: دعم صياغة SVG داخل شيفرة CSS (مثل `background`).
+
+  - key: options.css_missing_features.grid_lines_styling
+    t: تنسيق خطوط الشبكة
+  - key: options.css_missing_features.grid_lines_styling.description
+    t: إمكانية تنسيق الخطوط غير المرئية التي تقسّم الشبكة.
+
+  - key: options.css_missing_features.media_queries_variables
+    t: متغيرات استعلامات الوسائط
+  - key: options.css_missing_features.media_queries_variables.description
+    t: إمكانية استخدام المتغيرات داخل استعلامات الوسائط.
+
+  - key: options.css_missing_features.masonry_layout
+    t: تخطيط البناء الحجري
+  - key: options.css_missing_features.masonry_layout.description
+    t: دعم أصلي لتخطيطات الشبكات المتدفقة بحرية على نمط Pinterest.
+
+  - key: options.css_missing_features.css_toggle
+    t: مبدِّل CSS
+  - key: options.css_missing_features.css_toggle.description
+    t: طريقة لربط «قيمة قابلة للتبديل» بعنصر
+
+
+
   - key: features.regions
-    t: CSS Regions
-  - key: features.flexbox
-    t: Flexbox
+    t: مناطق CSS
   - key: features.multi_column
-    t: CSS Multi-Column
+    t: الأعمدة المتعددة في CSS
   - key: features.writing_modes
-    t: CSS Writing Modes
+    t: أنماط الكتابة في CSS
   - key: features.exclusions
-    t: CSS Exclusions
-  - key: features.position_sticky
-    t: "<code>position: sticky</code>"
-  - key: features.logical_properties
-    t: Logical Properties
-  - key: features.logical_properties.description
-    t: <code>margin-block-start</code>, <code>padding-inline-end</code>, etc.
-  - key: features.aspect_ratio
-    t: <code>aspect-ratio</code>
-  - key: features.content_visibility
-    t: <code>content-visibility</code>
+    t: الاستبعادات في CSS
+
   - key: features.flexbox_gap
-    t: Gap property for flexbox
-  - key: features.break_rules
-    t: Break rules
-  - key: features.break_rules.description
-    t: <code>break-inside</code>, <code>break-before</code>, <code>break-after</code>
+    t: "`gap` property for flexbox"
+
   - key: features.at_container
-    t: Container Queries
+    t: "`@container` Queries"
   - key: features.at_container.description
-    t: <code>@container</code> query
+    t: بما في ذلك استعلامات الحجم والنمط
 
-  # shapes & graphics
   - key: features.shapes
-    t: CSS Shapes
-  - key: features.object_fit
-    t: <code>object-fit</code>
-  - key: features.clip_path
-    t: <code>clip-path</code>
+    t: الأشكال في CSS
   - key: features.masks
-    t: CSS Masks
-  - key: features.blend_modes
-    t: Blend Modes
-  - key: features.blend_modes.description
-    t: The <code>mix-blend-mode</code> property
+    t: الأقنعة في CSS
   - key: features.filter_effects
-    t: CSS Filter Effects
-  - key: features.backdrop_filter
-    t: <code>backdrop-filter</code>
+    t: تأثيرات التصفية في CSS
 
+  - key: features.linear_easing_function
+    t: "`linear()` Easing Function"
+  - key: features.linear_easing_function.question
+    aliasFor: features.linear_easing_function
+  - key: features.blend_modes
+    t: أوضاع المزج
+  - key: features.blend_modes.question
+    aliasFor: features.blend_modes
   - key: features.intrinsic_sizing
-    t: Intrinsic Sizing
-  - key: features.intrinsic_sizing.description
-    t: <code>min-content</code>, <code>max-content</code>, <code>fit-content</code>
-  - key: features.repeating_linear_gradient
-    t: <code>repeating-linear-gradient()</code>
-  - key: features.conic_gradient
-    t: <code>conic-gradient()</code>
-  - key: features.color_function
-    t: <code>color()</code>
+    t: كلمات تحديد الحجم الجوهري
+  - key: features.gradient_color_spaces
+    t: فضاءات ألوان الاستيفاء
+  - key: features.gradient_color_spaces.question
+    aliasFor: features.gradient_color_spaces
 
-  - key: features.accent_color
-    t: <code>accent-color</code>
-
-  # interactions
-  - key: features.scroll_snap
-    t: CSS Scroll Snap
-  - key: features.overscroll_behavior
-    t: <code>overscroll-behavior</code>
-  - key: features.overflow_anchor
-    t: <code>overflow-anchor</code>
-  - key: features.touch_action
-    t: <code>touch-action</code>
-  - key: features.pointer_events
-    t: <code>pointer-events</code>
-  - key: features.scroll_timeline
-    t: <code>scroll-timeline</code>
-
-  # typography
   - key: features.web_fonts
-    t: Web fonts (@font-face)
+    t: خطوط الويب (`@font-face`)
   - key: features.variable_fonts
-    t: Variable fonts
+    t: الخطوط المتغيرة
   - key: features.line_breaking
-    t: Line breaking properties
-  - key: features.line_breaking.description
-    t: <code>overflow-wrap</code>, <code>word-break</code>, <code>line-break</code>, <code>hyphens</code>
-  - key: features.font_variant
-    t: <code>font-variant-*</code>
-  - key: features.initial_letter
-    t: <code>initial-letter</code>
-  - key: features.font_variant_numeric
-    t: <code>font-variant-numeric</code>
-  - key: features.font_display
-    t: <code>font-display</code>
-  - key: features.line_clamp
-    t: <code>line-clamp</code>
-  - key: features.leading_trim
-    t: <code>leading-trim</code>
-  - key: features.direction
-    t: <code>direction</code>
+    t: خصائص فصل الأسطر
   - key: features.direction.description
-    t: Also includes <code>dir</code> HTML attribute.
+    t: تشمل أيضًا سمة HTML المسماة `dir`.
 
-  # animations & transforms
   - key: features.transitions
-    t: CSS Transitions
+    t: انتقالات CSS
   - key: features.transforms
-    t: CSS Transforms
+    t: تحويلات CSS
   - key: features.animations
-    t: CSS Animations
-  - key: features.perspective
-    t: <code>perspective</code>
+    t: حركات CSS
 
-  # media queries/accessibility
-  - key: features.feature_support_queries
-    t: Feature Support Queries (<code>@supports</code>)
-  - key: features.prefers_reduced_motion
-    t: <code>prefers-reduced-motion</code>
-  - key: features.prefers_color_scheme
-    t: <code>prefers-color-scheme</code>
-  - key: features.color_gamut
-    t: <code>color-gamut</code>
+  - key: features.discrete_properties_animations
+    t: تحريك الخصائص المنفصلة
 
-  - key: features.prefers_reduced_data
-    t: <code>prefers-reduced-data</code>
+  - key: features.discrete_properties_animations.description
+    t: تحريك ظهور العناصر واختفائها بسهولة، مثل مربعات الحوار والنوافذ المنبثقة القابلة للإغلاق.
+
   - key: features.tabindex
-    t: <code>tabindex</code> HTML attribute
-  - key: features.tabindex.description
-    t: <code>&lt;div tabindex="0"&gt;</code>
-
-  - key: features.color_contrast
-    t: <code>color-contrast()</code>
-
-  - key: features.color_scheme
-    t: <code>color-scheme</code>
+    t: "`tabindex` HTML attribute"
 
   - key: features.aria_attributes
-    t: ARIA HTML Attributes
+    t: سمات HTML الخاصة بـ ARIA
   - key: features.aria_attributes.description
-    t: <code>role</code>, <code>aria-label</code>, etc.
+    t: "`role`, `aria-label`, etc."
 
-  # other features
   - key: features.variables
-    t: CSS Variables (Custom Properties)
+    t: متغيرات CSS (الخصائص المخصصة)
   - key: features.containment
-    t: CSS Containment
-  - key: features.will_change
-    t: <code>will-change</code>
-  - key: features.calc
-    t: <code>calc()</code>
-  - key: features.houdini
-    t: Houdini
+    t: الاحتواء في CSS
+
+  - key: features.css_nesting.description
+    t: التداخل الأصلي في CSS، باستثناء المعالجات المسبقة واللاحقة.
+
+  - key: features.trigonometric_functions
+    t: الدوال المثلثية
+  - key: features.trigonometric_functions.question
+    aliasFor: features.trigonometric_functions
+  - key: features.exponential_functions
+    t: الدوال الأسية
+  - key: features.sign_related_functions
+    t: الدوال المتعلقة بالإشارة
+  - key: features.stepped_value_functions
+    t: دوال القيم المتدرجة
+  - key: features.css_nesting
+    t: التداخل في CSS
+  - key: features.shadow_dom_css
+    t: ميزات Shadow DOM
+  - key: features.individual_transform_properties
+    t: خصائص التحويل الفردية
+  - key: features.individual_transform_properties.question
+    aliasFor: features.individual_transform_properties
   - key: features.comparison_functions
-    t: CSS Comparison Functions
-  - key: features.comparison_functions.description
-    t: <code>min()</code>, <code>max()</code>, and <code>clamp()</code>
+    t: دوال المقارنة في CSS
+  - key: features.comparison_functions.question
+    aliasFor: features.comparison_functions
+  - key: features.math_functions
+    t: دوال الرياضيات في CSS
+  - key: features.viewport_units
+    t: وحدات إطار العرض (`vh` و`vw`)
+  - key: features.cascade_layers
+    t: طبقات التتالي
+  - key: features.cascade_layers.question
+    aliasFor: features.cascade_layers
 
-  - key: features.at_property
-    t: Houdini Custom Properties
-  - key: features.at_property.description
-    t: <code>@property</code>
-  - key: features.at_layer
-    t: <code>@layer</code>
-  - key: features.marker
-    t: <code>::marker</code> pseudo-element
-
-  # missing features (see also options)
   - key: features.nesting
-    t: Nesting
+    t: التداخل
   - key: features.nesting.description
-    t: Being able to nest styles in native CSS.
+    t: إمكانية تداخل الأنماط في CSS الأصلي.
   - key: features.parent_selector
-    t: Parent Selector
+    t: محدِّد العنصر الأب
   - key: features.parent_selector.description
-    t: The ability to target a parent element based on its children.
+    t: إمكانية استهداف عنصر أب بناءً على عناصره الأبناء.
   - key: features.browser_support
-    t: Browser Support
+    t: دعم المتصفحات
   - key: features.browser_support.description
-    t: Better browser support for existing features.
+    t: دعم أفضل للميزات الحالية في المتصفحات.
   - key: features.mixins
-    t: Mixins
+    t: المزائج
   - key: features.mixins.description
-    t: Group and reuse definitions dynamically.
+    t: تجميع التعريفات وإعادة استخدامها ديناميكيًا.
   - key: features.color_functions
-    t: Color Functions
+    t: دوال الألوان
   - key: features.color_functions.description
-    t: Functions for manipulating color values.
+    t: دوال لمعالجة قيم الألوان (`color()` و`color-mix()` و`contrast-color()`…).
   - key: features.container_queries
-    t: Container Queries
+    t: استعلامات الحاوية
   - key: features.container_queries.description
-    t: Being able to write styles based on the parent container's dimensions.
+    t: إمكانية كتابة الأنماط استنادًا إلى أبعاد الحاوية الأب.
   - key: features.scoping
-    t: Scoping
+    t: تحديد النطاق
   - key: features.scoping.description
-    t: The ability to be more specific about where your styles are applied.
+    t: إمكانية تحديد المواضع التي تُطبّق فيها أنماطك بدقة أكبر.
 
-  ###########################################################################
-  # Units & Selectors
-  ###########################################################################
 
   - key: features_others.units
-    t: Units
+    t: الوحدات
   - key: features_others.units.description
-    t: Which of these CSS units have you used?
+    t: أي من وحدات CSS التالية استخدمت؟
 
   - key: options.units.px
     t: px
@@ -484,9 +704,9 @@ translations:
     t: in
 
   - key: features_others.pseudo_elements
-    t: Pseudo Elements
+    t: العناصر الزائفة
   - key: features_others.pseudo_elements.description
-    t: Which of these CSS pseudo-elements have you used?
+    t: أي من عناصر CSS الزائفة التالية استخدمت؟
 
   - key: options.pseudo_elements.before
     t: "::before"
@@ -506,23 +726,23 @@ translations:
     t: "::backdrop"
 
   - key: features_others.combinators
-    t: Combinators
+    t: المركِّبات
   - key: features_others.combinators.description
-    t: Which of these combinations CSS selectors have you used?
+    t: أي من مركِّبات محدِّدات CSS التالية استخدمت؟
 
   - key: options.combinators.descendant
-    t: div span (descendant)
+    t: div span (سليل)
   - key: options.combinators.child
-    t: div > span (child)
+    t: div > span (ابن)
   - key: options.combinators.next_sibling
-    t: div + div (next sibling)
+    t: div + div (الشقيق التالي)
   - key: options.combinators.subsequent_sibling
-    t: div ~ div (subsequent sibling)
+    t: div ~ div (الأشقاء اللاحقون)
 
   - key: features_others.tree_document_structure
-    t: Tree / Document Structure
+    t: بنية الشجرة / المستند
   - key: features_others.tree_document_structure.description
-    t: Which of these structure related CSS selectors have you used?
+    t: أي من محدِّدات CSS التالية المتعلقة بالبنية استخدمت؟
 
   - key: options.tree_document_structure.root
     t: :root
@@ -560,27 +780,27 @@ translations:
     t: :has()
 
   - key: features_others.attributes
-    t: Attributes
+    t: السمات
   - key: features_others.attributes.description
-    t: Which of these CSS attributes selectors have you used?
+    t: أي من محدِّدات سمات CSS التالية استخدمت؟
 
   - key: options.attributes.presence
-    t: div[foo] (Presence)
+    t: div[foo] (الوجود)
   - key: options.attributes.equality
-    t: div[foo="bar"] (Equality)
+    t: div[foo="bar"] (المساواة)
   - key: options.attributes.starts_with
-    t: div[foo^="bar"] (Starts with)
+    t: div[foo^="bar"] (يبدأ بـ)
   - key: options.attributes.ends_with
-    t: div[foo$="bar"] (Ends with)
+    t: div[foo$="bar"] (ينتهي بـ)
   - key: options.attributes.contains_word
-    t: div[foo~="bar"] (Contains word)
+    t: div[foo~="bar"] (يحتوي على كلمة)
   - key: options.attributes.contains_substring
-    t: div[foo*="bar"] (Contains substring)
+    t: div[foo*="bar"] (يحتوي على سلسلة فرعية)
 
   - key: features_others.links_urls
-    t: Links/URLs
+    t: الروابط وعناوين URL
   - key: features_others.links_urls.description
-    t: Which of these links & URLs related CSS selectors have you used?
+    t: أي من محدِّدات CSS التالية المتعلقة بالروابط وعناوين URL استخدمت؟
 
   - key: options.links_urls.any_link
     t: :any-link
@@ -592,9 +812,9 @@ translations:
     t: :target
 
   - key: features_others.interaction
-    t: Interaction
+    t: التفاعل
   - key: features_others.interaction.description
-    t: Which of these interaction CSS selectors have you used?
+    t: أي من محدِّدات CSS التالية المتعلقة بالتفاعل استخدمت؟
 
   - key: options.interaction.hover
     t: :hover
@@ -608,9 +828,9 @@ translations:
     t: :focus-visible
 
   - key: features_others.form_controls
-    t: Form Controls
+    t: عناصر التحكم في النماذج
   - key: features_others.form_controls.description
-    t: Which of these form related CSS selectors have you used?
+    t: أي من محدِّدات CSS التالية المتعلقة بالنماذج استخدمت؟
 
   - key: options.form_controls.enabled_disabled
     t: :enabled and :disabled
@@ -633,142 +853,570 @@ translations:
   - key: options.form_controls.required_optional
     t: :required and :optional
 
-  ###########################################################################
-  # Environments
-  ###########################################################################
+  - key: options.css_js_balance.0
+    t: 100% CSS
+  - key: options.css_js_balance.4
+    t: 50%–50%
+  - key: options.css_js_balance.8
+    t: 100% JS
+
+
+  - key: tools.pre_post_processors
+    t: المعالجات المسبقة واللاحقة
+    aliases:
+      - other_tools.pre_post_processors
+  - key: tools.pre_post_processors.question
+    t: ما المعالجات المسبقة واللاحقة لـ CSS التي تستخدمها؟
+    aliases:
+      - other_tools.pre_post_processors.question
+
+  - key: tools.css_frameworks
+    t: أُطر عمل CSS
+    aliases:
+      - other_tools.css_frameworks
+  - key: tools.css_frameworks.question
+    t: ما أُطر عمل CSS التي تستخدمها؟
+    aliases:
+      - other_tools.css_frameworks.question
+  - key: tools.css_frameworks.prompt
+    t: أُطر عمل أو مكتبات توفر مكونات أو أنماطًا جاهزة.
+    aliases:
+      - other_tools.css_frameworks.prompt
+
+  - key: options.css_frameworks.custom_framework
+    t: إطار عمل مخصص / داخلي
+    aliases:
+      - tools.custom_framework
+
+  - key: tools.css_in_js
+    t: CSS-in-JS
+    aliases:
+      - other_tools.css_in_js
+  - key: tools.css_in_js.question
+    t: ما مكتبات CSS-in-JS التي تستخدمها؟
+    aliases:
+      - other_tools.css_in_js.question
+
+  - key: tools_others.browsers
+    t: المتصفحات
+    aliases:
+      - other_tools.browsers
+  - key: tools_others.browsers.question
+    t: ما المتصفح أو المتصفحات التي تعمل عليها غالبًا أثناء التطوير الأولي؟
+    aliases:
+      - other_tools.browsers.question
+
 
   - key: environments.browsers
-    t: Browsers
+    t: المتصفحات
   - key: environments.browsers.description
-    t: Which browsers do you test in?
+    t: ما المتصفحات التي تختبر عليها؟
 
   - key: environments.form_factors
-    t: Testing Environments
+    t: بيئات الاختبار
   - key: environments.form_factors.question
-    t: Which form factors or environments do you test on?
+    t: ما أشكال الأجهزة أو البيئات التي تختبر عليها؟
+  - key: environments.form_factors.others
+    t: بيئات اختبار أخرى
+  - key: environments.form_factors.others.description
+    t: أشكال الأجهزة أو البيئات الأخرى التي تختبر عليها عادةً.
+
+  - key: usage.form_factors
+    aliasFor: environments.form_factors
+  - key: usage.form_factors.question
+    aliasFor: environments.form_factors.question
+  - key: usage.form_factors.others
+    aliasFor: environments.form_factors.others
+  - key: usage.form_factors_freeform
+    aliasFor: environments.form_factors.others
+  - key: usage.form_factors.others.description
+    aliasFor: environments.form_factors.others.description
 
   - key: environments.accessibility_features
-    t: Accessibility Features
+    t: ميزات إمكانية الوصول
   - key: environments.accessibility_features.question
-    t: Which accessibility features do you usually implement?
+    t: ما ميزات إمكانية الوصول التي تطبقها عادةً؟
   - key: environments.accessibility_features.others
-    t: Other Accessibility Features
+    t: ميزات أخرى لإمكانية الوصول
   - key: environments.accessibility_features.others.description
-    t: Other accessibility features you usually implement
+    t: ميزات إمكانية الوصول الأخرى التي تطبقها عادةً
 
   - key: environments.css_for_print
-    t: CSS for Print
+    t: CSS للطباعة
   - key: environments.css_for_print.question
-    t: Do you write print styles?
+    t: هل تكتب أنماطًا للطباعة؟
 
   - key: environments.css_for_email
-    t: CSS for Email Clients
+    t: CSS لبرامج البريد الإلكتروني
   - key: environments.css_for_email.question
-    t: Do you write CSS for email clients?
+    t: هل تكتب CSS لبرامج البريد الإلكتروني؟
 
   - key: environments.what_do_you_use_css_for
-    t: What do you mainly use CSS for?
+    t: استخدام CSS
   - key: environments.what_do_you_use_css_for.question
-    t: What kind of project do you usually use CSS for?
+    t: ما نوع المشاريع التي تستخدم CSS فيها عادةً؟
   - key: environments.what_do_you_use_css_for.others
-    t: Other kinds of projects
+    t: أنواع أخرى من المشاريع
+
+  - key: usage.what_do_you_use_css_for
+    aliasFor: environments.what_do_you_use_css_for
+  - key: usage.what_do_you_use_css_for.question
+    aliasFor: environments.what_do_you_use_css_for.question
+
+  - key: usage.what_do_you_use_css_for
+    aliasFor: environments.what_do_you_use_css_for
+  - key: usage.what_do_you_use_css_for.others
+    aliasFor: environments.what_do_you_use_css_for.others
+  - key: usage.what_do_you_use_css_for_freeform
+    aliasFor: environments.what_do_you_use_css_for.others
 
   - key: charts.axis_legends.css_for_print
-    t: Frequency
+    t: التكرار
   - key: charts.axis_legends.css_for_email
-    t: Frequency
+    t: التكرار
 
   - key: tools_others.tool_evaluation
-    t: Library Evaluation
+    t: تقييم المكتبات
   - key: tools_others.tool_evaluation.description
-    t: For each matchup, pick the factor you prioritize when evaluating a new library.
+    t: في كل مقارنة، اختر العامل الذي تعطيه الأولوية عند تقييم مكتبة جديدة.
 
-  ###########################################################################
-  # Opinions
-  ###########################################################################
 
   - key: opinions.css_easy_to_learn
-    t: CSS is easy to learn
+    t: من السهل تعلم CSS
   - key: opinions.css_easy_to_learn.title
-    t: Learning Curve
+    t: منحنى التعلم
 
   - key: opinions.css_evolving_slowly
-    t: CSS is evolving too slowly
+    t: يتطور CSS ببطء شديد
   - key: opinions.css_evolving_slowly.title
-    t: Rate of Change
+    t: وتيرة التغيير
 
   - key: opinions.utility_classes_to_be_avoided
-    t: Utility (non-semantic) classes (.center, .large-text, etc.) should be avoided
+    t: ينبغي تجنب الأصناف المساعدة (غير الدلالية) مثل (.center و.large-text وغيرها)
   - key: opinions.utility_classes_to_be_avoided.title
-    t: Non-Semantic Classes
+    t: الأصناف غير الدلالية
 
   - key: opinions.selector_nesting_to_be_avoided
-    t: Selector nesting (.foo .bar ul li {...}) should be avoided
+    t: ينبغي تجنب تداخل المحدِّدات مثل (.foo .bar ul li {...})
   - key: opinions.selector_nesting_to_be_avoided.title
-    t: Selector Nesting
+    t: تداخل المحدِّدات
 
   - key: opinions.css_is_programming_language
-    t: CSS is a programming language
+    t: CSS لغة برمجة
   - key: opinions.css_is_programming_language.title
-    t: Programming Language
+    t: لغة برمجة
 
   - key: opinions.enjoy_writing_css
-    t: I enjoy writing CSS
+    t: أستمتع بكتابة CSS
   - key: opinions.enjoy_writing_css.title
-    t: Enjoyment
+    t: الاستمتاع
 
-  # Browser interoperability question
+  - key: usage.css_pace_of_change
+    t: وتيرة التغيير
+  - key: usage.css_pace_of_change.question
+    t: إلى أي مدى تستطيع مواكبة ميزات CSS الجديدة عمومًا، مثل الميزات المذكورة في هذا الاستطلاع؟
+
+  - key: options.css_pace_of_change.1
+    t: لم أتعلم معظم الميزات أو أجربها
+    aliases:
+      - options.js_pace_of_change.1
+
+  - key: options.css_pace_of_change.2
+    t: تعرفت على بعض الميزات، لكنني لم أجربها
+    aliases:
+      - options.js_pace_of_change.2
+
+  - key: options.css_pace_of_change.3
+    t: تعرفت على بعض الميزات وجربتها
+    aliases:
+      - options.js_pace_of_change.3
+
+  - key: options.css_pace_of_change.4
+    t: تعرفت على معظم الميزات وجربت بعضها
+    aliases:
+      - options.js_pace_of_change.4
+
+  - key: options.css_pace_of_change.5
+    t: تعرفت على معظم الميزات وجربتها
+    aliases:
+      - options.js_pace_of_change.5
+
   - key: opinions_others.browser_interoperability_features.others
-    t: Browser Incompatibilities
+    t: أوجه عدم التوافق بين المتصفحات
   - key: opinions_others.browser_interoperability_features.others.description
     t: >
-      Are there any CSS features you have difficulties using 
-      because of differences between browsers?
+      هل توجد ميزات CSS حالية تجد صعوبة في استخدامها (أو تتجنبها تمامًا)
+      بسبب نقص الدعم أو الاختلافات بين المتصفحات؟
 
-  # Pain Points
+  - key: usage.css_interoperability_features
+    aliasFor: opinions_others.browser_interoperability_features.others
+  - key: usage.css_interoperability_features.question
+    aliasFor: opinions_others.browser_interoperability_features.others.description
+
+  - key: usage.css_interoperability_features_freeform
+    aliasFor: opinions_others.browser_interoperability_features.others
+  - key: usage.interoperability_features_freeform
+    aliasFor: opinions_others.browser_interoperability_features.others
+  - key: usage.interoperability_features_freeform.others
+    aliasFor: opinions_others.browser_interoperability_features.others
+
+  - key: usage.interoperability_features_freeform.description
+    aliasFor: opinions_others.browser_interoperability_features.others.description
+  - key: usage.interoperability_features_freeform.others.description
+    aliasFor: opinions_others.browser_interoperability_features.others.description
+
+  - key: options.css_interoperability_features.math_functions
+    aliasFor: features.math_functions
+  - key: options.css_interoperability_features.css_nesting
+    aliasFor: features.css_nesting
+  - key: options.css_interoperability_features.at_container
+    aliasFor: features.at_container
+
+  - key: options.css_interoperability_features.color_functions
+    aliasFor: features.color_functions
+  - key: options.css_interoperability_features.color_functions.description
+    aliasFor: features.color_functions.description
+  - key: options.css_interoperability_features.cascade_layers
+    aliasFor: features.cascade_layers
+  - key: options.css_interoperability_features.scrollbar
+    t: تنسيق شريط التمرير
+
+  - key: options.css_interoperability_features.safari_unsupported_features
+    t: مشكلات Safari
+    aliases:
+      - options.css_missing_features.safari_unsupported_features
+
+  - key: options.css_interoperability_features.na
+    t: لا شيء
+
   - key: opinions.css_pain_points
     t: CSS Pain Points
   - key: opinions.css_pain_points.description
-    t: For each matchup, pick the aspect of CSS you struggle with the most.
+    t: في كل مقارنة، اختر الجانب من CSS الذي تواجه فيه أكبر صعوبة.
+
+  - key: pain_points.css_general_pain_points.short
+    t: تحديات عامة
 
   - key: opinions_others.css_pain_points.others
-    t: Other CSS Pain Points
+    t: تحديات CSS عامة
+    aliases:
+      - usage.css_pain_points
+      - usage.css_general_pain_points
+      - pain_points.css_general_pain_points
 
-  # Missing Features
+  - key: usage.other_pain_points_freeform
+    t: هل تواجه تحديات أخرى تتعلق بكتابة CSS؟
+    aliases:
+      - usage.other_pain_points_freeform.others
+      - usage.css_pain_points.question
+      - usage.css_pain_points_freeform
+      - usage.css_general_pain_points.question
+      - pain_points.css_general_pain_points.question
+
+  - key: options.css_pain_points.na
+    t: لا شيء
+
+  - key: options.css_general_pain_points.layout_and_positioning_issues
+    t: التخطيط وتحديد المواضع
+  - key: options.css_general_pain_points.excessive_tailwind_use
+    t: الإفراط في استخدام Tailwind
+  - key: options.css_general_pain_points.hard_to_memorize
+    t: صياغة يصعب تذكرها
+
   - key: opinions.css_missing_features
-    t: What do you feel is currently missing from CSS?
+    t: ما الذي ترى أنه ينقص CSS حاليًا؟
   - key: opinions.css_missing_features.description
-    t: For each matchup, pick the feature you'd most like to be able to use in CSS today.
+    t: في كل مقارنة، اختر الميزة التي تودّ أكثر من غيرها استخدامها في CSS اليوم.
+
+  - key: usage.missing_features_freeform
+    t: ما الميزات التي ترى أنها مفقودة تمامًا من CSS حاليًا؟
+  - key: usage.missing_features_freeform.others
+    aliasFor: usage.missing_features_freeform
+  - key: usage.missing_features_freeform
+    aliasFor: usage.missing_features_freeform
+
+  - key: usage.css_missing_features
+    t: الميزات المفقودة
+    aliases:
+      - usage.css_missing_features.short
+  - key: usage.css_missing_features.question
+    aliasFor: usage.missing_features_freeform
+
   - key: opinions_others.css_missing_features.others
-    t: Other Missing Features
-  - key: opinions_others.css_missing_features.others.note
-    t: >
-      These results were normalized based on the contents of a freeform field.
-      To view the raw, unprocessed responses check out [whatsmissingfromcss.com](http://whatsmissingfromcss.com/).
+    t: ميزات أخرى مفقودة
+
+  - key: options.css_missing_features.na
+    t: لا شيء
+
+  - key: features.missing_features.default
+    t: أبرز الميزات المفقودة إجمالًا.
+
 
   - key: opinions.sum_up_one_word_css
-    t: CSS in one word
+    t: CSS بكلمة واحدة
   - key: opinions.sum_up_one_word_css.description
-    t: How would you sum up your opinion of CSS in one word?
+    t: كيف تلخص رأيك في CSS بكلمة واحدة؟
 
   - key: happiness.pre_post_processors
-    t: How happy are you with the state of pre/post-processors?
+    t: ما مدى رضاك عن وضع المعالجات المسبقة واللاحقة؟
   - key: happiness.css_in_js
-    t: How happy are you with the state of CSS-in-JS libraries?
+    t: ما مدى رضاك عن وضع مكتبات CSS-in-JS؟
+  - key: css_in_js.css_in_js_happiness
+    aliasFor: happiness.css_in_js
   - key: happiness.css_frameworks
-    t: How happy are you with the state of CSS frameworks?
+    t: ما مدى رضاك عن وضع أُطر عمل CSS؟
+  - key: css_frameworks.css_frameworks_happiness
+    aliasFor: happiness.css_frameworks
 
-  - key: happiness.state_of_the_web
-    t: How happy are you with the general state of web technologies?
+  - key: options.state_of_the_web_happiness.0
+    aliasFor: options.happiness.0
+  - key: options.state_of_the_web_happiness.1
+    aliasFor: options.happiness.1
+  - key: options.state_of_the_web_happiness.2
+    aliasFor: options.happiness.2
+  - key: options.state_of_the_web_happiness.3
+    aliasFor: options.happiness.3
+  - key: options.state_of_the_web_happiness.4
+    aliasFor: options.happiness.4
 
   - key: happiness.state_of_css
-    t: How happy are you with the general state of CSS?
+    t: حالة CSS
+  - key: happiness.state_of_css.question
+    t: ما مدى رضاك عمومًا عن حالة CSS؟
+  - key: usage.state_of_css_happiness
+    aliasFor: happiness.state_of_css
+  - key: usage.state_of_css_happiness.question
+    aliasFor: happiness.state_of_css.question
 
-  ###########################################################################
-  # Resources
-  ###########################################################################
+  - key: options.state_of_css_happiness.0
+    aliasFor: options.happiness.0
+  - key: options.state_of_css_happiness.1
+    aliasFor: options.happiness.1
+  - key: options.state_of_css_happiness.2
+    aliasFor: options.happiness.2
+  - key: options.state_of_css_happiness.3
+    aliasFor: options.happiness.3
+  - key: options.state_of_css_happiness.4
+    aliasFor: options.happiness.4
+
+  - key: css_pain_points.css_pain_points_wins
+    t: CSS Pain Points
+  - key: css_pain_points.css_pain_points_wins.description
+    t: ما الجانب من CSS الذي تواجه فيه أكبر صعوبة؟ رُتبت النتائج حسب عدد جولات المنافسة التي فاز بها كل خيار.
+
+  - key: css_pain_points.css_pain_points_matchups
+    t: تحديات CSS (المقارنات)
+  - key: css_pain_points.css_pain_points_matchups.description
+    t: ما الجانب من CSS الذي تواجه فيه أكبر صعوبة؟ نسبة الجولات التي فاز فيها الخيار الأيسر على الخيار العلوي.
+
+  - key: css_missing_features.css_missing_features_wins
+    t: ميزات مفقودة من CSS
+  - key: css_missing_features.css_missing_features_wins.description
+    t: ما الميزة التي تودّ أكثر من غيرها استخدامها في CSS اليوم؟ رُتبت النتائج حسب عدد جولات المنافسة التي فاز بها كل خيار.
+
+  - key: css_missing_features.css_missing_features_matchups
+    t: ميزات مفقودة من CSS (المقارنات)
+  - key: css_missing_features.css_missing_features_matchups.description
+    t: ما الميزة التي تودّ أكثر من غيرها استخدامها في CSS اليوم؟ نسبة الجولات التي فاز فيها الخيار الأيسر على الخيار العلوي.
+
+
+  - key: usage.css_js_balance
+    t: التوازن بين CSS وJavaScript
+  - key: usage.css_js_balance.question
+    t: كيف توزع وقتك بين كتابة CSS (بما في ذلك ترميز HTML) وكتابة شيفرة JavaScript؟
+
+  - key: usage.css_usage_type
+    t: استخدام CSS
+  - key: usage.css_usage_type.question
+    t: في أي سياق تستخدم CSS غالبًا؟
+  - key: usage.css_usage_type.others
+    t: استخدامات أخرى لـ CSS
+
+  - key: usage.usage_type
+    aliasFor: usage.css_usage_type
+  - key: usage.usage_type.question
+    aliasFor: usage.css_usage_type.question
+  - key: usage.css_usage_type.others
+    aliasFor: usage.css_usage_type.others
+
+  - key: usage.design_methodology
+    t: منهجية التصميم
+  - key: usage.design_methodology.question
+    t: أي مما يلي يصف على أفضل وجه كيفية تصميمك باستخدام CSS غالبًا؟
+  - key: options.design_methodology.implement_other_peoples_designs
+    t: أنفذ تصاميم الآخرين
+  - key: options.design_methodology.design_in_design_apps
+    t: أنشئ تصاميمي في تطبيقات التصميم، ثم أنفذها باستخدام CSS
+  - key: options.design_methodology.design_in_css
+    t: أنفذ تصاميمي بنفسي مباشرةً باستخدام CSS
+
+  - key: usage.baseline_awareness
+    t: معرفة Baseline
+  - key: usage.baseline_awareness.question
+    t: حان وقت الاختبار! ما هو Web Platform Baseline؟
+
+  - key: options.baseline_awareness.text_formatting
+    t: مجموعة من ميزات تخطيط النصوص الجديدة
+  - key: options.baseline_awareness.performance_testing_tool
+    t: أداة لاختبار الأداء داخل المتصفح
+  - key: options.baseline_awareness.supported_apis
+    t: مجموعة من ميزات الويب وواجهات البرمجة التي تدعمها جميع المتصفحات الرئيسية
+  - key: options.baseline_awareness.code_examples
+    t: مجموعة من أمثلة الشيفرة القابلة لإعادة الاستخدام بين المشاريع
+  - key: options.baseline_awareness.no_idea
+    t: لا أعرف
+
+  - key: usage.favorite_new_features
+    t: الميزة الجديدة المفضلة
+  - key: usage.favorite_new_features.question
+    t: ما ميزات CSS الجديدة المفضلة لديك والتي بدأت باستخدامها هذا العام؟
+
+  - key: usage.gamechanger_feature
+    t: الميزة الأشد تأثيرًا
+  - key: usage.gamechanger_feature.question
+    t: خلال السنوات الخمس الماضية، ما الميزة التي كان لها أكبر أثر في طريقة كتابتك لـ CSS؟
+
+
+  - key: usage.css_ai_generated_code_balance
+    t: إنشاء شيفرة CSS بالذكاء الاصطناعي
+  - key: usage.css_ai_generated_code_balance.question
+    t: ما نسبة شيفرة CSS التي تنتجها ويُنشئها الذكاء الاصطناعي؟
+  - key: usage.css_ai_generated_code_balance.prompt
+    aliasFor: usage.ai_generated_code_balance.prompt
+
 
   - key: resources.first_steps_css
-    t: First Steps With CSS
+    t: الخطوات الأولى مع CSS
   - key: resources.first_steps_css.description
-    t: When first starting out, how did you initially learn CSS?
+    t: عندما بدأت تعلم CSS، ما المصادر التي استخدمتها في البداية؟
+
+  - key: resources.learning_methods_css
+    t: طرق تعلم CSS
+  - key: resources.learning_methods_css.description
+    t: ما المصادر التي استخدمتها لتعلم CSS؟
+
+  - key: resources.sites_courses_css
+    aliasFor: resources.sites_courses
+  - key: resources.sites_courses_css.description
+    t: ما المواقع أو الدورات وغيرها المتعلقة بـ CSS التي تستخدمها لتعلمها؟
+
+  - key: resources.blogs_news_magazines.question
+    t: ما المدونات أو المجلات أو النشرات البريدية وغيرها التي تقرؤها لمتابعة مستجدات CSS؟
+
+  - key: resources.courses.question
+    t: ما الدورات أو المواد الأخرى (مثل الفيديوهات والكتب) التي استخدمتها لتعلم CSS؟
+
+  - key: resources.podcasts_css
+    aliasFor: resources.podcasts
+  - key: resources.podcasts_css.description
+    t: ما البودكاستات المتعلقة بـ CSS التي تستمع إليها؟
+
+  - key: resources.people_css.others
+    aliasFor: resources.people.others
+  - key: resources.people_css.others.description
+    t: أشخاص تقرأ لهم أو تتابعهم أو ترغب في إبراز إسهاماتهم في منظومة CSS.
+
+  - key: resources.people.question
+    t: من الأشخاص الذين تقرأ لهم أو تتابعهم أو ترغب في إبرازهم في منظومة CSS؟
+
+
+  - key: features.features_intro_css
+    t: |
+      مرحبًا بك في الاستطلاع! يهدف هذا الجزء الأول إلى معرفة
+      **ميزات** CSS التي تعرفها.
+
+      وبالمناسبة، إذا أردت إخبارنا بالمزيد عن أي من اختياراتك، فما عليك سوى النقر على أيقونة «التعليق» الصغيرة!
+
+  - key: tools.tools_intro_css
+    t: |
+      يركز القسمان التاليان على **المكتبات** و**أُطر العمل** التي تشكل
+      منظومة CSS. أخبرنا بما يثير حماسك!
+
+  - key: options.features_categories.layout
+    aliasFor: sections.layout.title
+  - key: options.features_categories.shapes_graphics
+    aliasFor: sections.shapes_graphics.title
+  - key: options.features_categories.interactions
+    aliasFor: sections.interactions.title
+  - key: options.features_categories.typography
+    aliasFor: sections.typography.title
+  - key: options.features_categories.accessibility
+    aliasFor: sections.accessibility.title
+  - key: options.features_categories.other_features
+    aliasFor: sections.other_features.title
+  - key: options.features_categories.colors
+    aliasFor: sections.colors.title
+  - key: options.features_categories.selectors
+    aliasFor: sections.selectors.title
+  - key: options.features_categories.math_features
+    aliasFor: sections.math_features.title
+
+  - key: sections.pain_points.title
+    t: التحديات
+
+  - key: features.layout
+    aliasFor: sections.layout.title
+  - key: features.layout.description
+    aliasFor: sections.layout.description
+
+  - key: features.shapes_graphics
+    aliasFor: sections.shapes_graphics.title
+  - key: features.shapes_graphics.description
+    aliasFor: sections.shapes_graphics.description
+
+  - key: features.interactions
+    aliasFor: sections.interactions.title
+  - key: features.interactions.description
+    aliasFor: sections.interactions.description
+
+  - key: features.typography
+    aliasFor: sections.typography.title
+  - key: features.typography.description
+    aliasFor: sections.typography.description
+
+  - key: features.accessibility
+    aliasFor: sections.accessibility.title
+  - key: features.accessibility.description
+    aliasFor: sections.accessibility.description
+
+  - key: features.other_features
+    aliasFor: sections.other_features.title
+  - key: features.other_features.description
+    aliasFor: sections.other_features.description
+
+  - key: features.colors
+    aliasFor: sections.colors.title
+  - key: features.colors.description
+    aliasFor: sections.colors.description
+
+  - key: features.selectors
+    aliasFor: sections.selectors.title
+  - key: features.selectors.description
+    aliasFor: sections.selectors.description
+
+  - key: features.math_features
+    aliasFor: sections.math_features.title
+  - key: features.math_features.description
+    aliasFor: sections.math_features.description
+
+
+  - key: faq.data_used_css
+    t: كيف ستُستخدم هذه البيانات؟
+  - key: faq.data_used_css.description
+    t: >
+      ستُنشر جميع البيانات المجمعة علنًا ليتمكن أي مطور أو شركة من الاطلاع عليها.
+      كما [تستخدم شركات المتصفحات هذه البيانات](https://web.dev/interop-2023/) لتحديد مجالات التركيز وإرشاد خططها المستقبلية.
+
+  - key: faq.who_should_take_survey_css
+    t: من ينبغي له المشاركة في هذا الاستطلاع؟
+  - key: faq.who_should_take_survey_css.description
+    t: >
+      هذا استطلاع مفتوح لكل من يكتب CSS، سواء بانتظام
+      أو من حين لآخر، ضمن عمله أو دراسته أو لمجرد المتعة!
+
+  - key: faq.survey_goals_css
+    t: ما هدف هذا الاستطلاع؟
+  - key: faq.survey_goals_css.description
+    t: >
+      يهدف الاستطلاع إلى تتبع تطور الميزات والمكتبات القادمة،
+      ومساعدة المطورين على تحديد التقنيات الجديدة التي ينبغي التركيز عليها.
