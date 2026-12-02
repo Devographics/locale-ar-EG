@@ -17,7 +17,9 @@ on:
   pull_request:
     branches: ["main"]
   schedule:
-    - cron: '0 6 * * *'
+    # Offset to 06:21 UTC to avoid the top-of-hour load peak; GitHub may still delay scheduled runs during high load.
+    # https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule
+    - cron: '21 6 * * *'
 
 jobs:
   analyze:
